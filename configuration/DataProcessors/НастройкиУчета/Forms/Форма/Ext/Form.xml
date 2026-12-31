@@ -1,0 +1,270 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="ЧислоМесяцевРасхода" id="1">
+			<DataPath>ЧислоМесяцевРасхода</DataPath>
+			<ContextMenu name="ЧислоМесяцевРасходаКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="ЧислоМесяцевРасходаExtendedTooltip" id="3"/>
+		</InputField>
+		<InputField name="ГоризонтПланированияМесяцев" id="4">
+			<DataPath>ГоризонтПланированияМесяцев</DataPath>
+			<ContextMenu name="ГоризонтПланированияМесяцевКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="ГоризонтПланированияМесяцевExtendedTooltip" id="6"/>
+		</InputField>
+		<InputField name="ЭтикеткаШиринаМм" id="7">
+			<DataPath>ЭтикеткаШиринаМм</DataPath>
+			<ContextMenu name="ЭтикеткаШиринаМмКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="ЭтикеткаШиринаМмExtendedTooltip" id="9"/>
+		</InputField>
+		<InputField name="ЭтикеткаВысотаМм" id="10">
+			<DataPath>ЭтикеткаВысотаМм</DataPath>
+			<ContextMenu name="ЭтикеткаВысотаМмКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="ЭтикеткаВысотаМмExtendedTooltip" id="12"/>
+		</InputField>
+		<InputField name="ЭтикеткаКолонок" id="13">
+			<DataPath>ЭтикеткаКолонок</DataPath>
+			<ContextMenu name="ЭтикеткаКолонокКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="ЭтикеткаКолонокExtendedTooltip" id="15"/>
+		</InputField>
+		<InputField name="ЭтикеткаРядов" id="16">
+			<DataPath>ЭтикеткаРядов</DataPath>
+			<ContextMenu name="ЭтикеткаРядовКонтекстноеМеню" id="17"/>
+			<ExtendedTooltip name="ЭтикеткаРядовExtendedTooltip" id="18"/>
+		</InputField>
+		<InputField name="ЭтикеткаПолеСлеваМм" id="19">
+			<DataPath>ЭтикеткаПолеСлеваМм</DataPath>
+			<ContextMenu name="ЭтикеткаПолеСлеваМмКонтекстноеМеню" id="20"/>
+			<ExtendedTooltip name="ЭтикеткаПолеСлеваМмExtendedTooltip" id="21"/>
+		</InputField>
+		<InputField name="ЭтикеткаПолеСверхуМм" id="22">
+			<DataPath>ЭтикеткаПолеСверхуМм</DataPath>
+			<ContextMenu name="ЭтикеткаПолеСверхуМмКонтекстноеМеню" id="23"/>
+			<ExtendedTooltip name="ЭтикеткаПолеСверхуМмExtendedTooltip" id="24"/>
+		</InputField>
+		<InputField name="ЭтикеткаПолеСправаМм" id="25">
+			<DataPath>ЭтикеткаПолеСправаМм</DataPath>
+			<ContextMenu name="ЭтикеткаПолеСправаМмКонтекстноеМеню" id="26"/>
+			<ExtendedTooltip name="ЭтикеткаПолеСправаМмExtendedTooltip" id="27"/>
+		</InputField>
+		<InputField name="ЭтикеткаПолеСнизуМм" id="28">
+			<DataPath>ЭтикеткаПолеСнизуМм</DataPath>
+			<ContextMenu name="ЭтикеткаПолеСнизуМмКонтекстноеМеню" id="29"/>
+			<ExtendedTooltip name="ЭтикеткаПолеСнизуМмExtendedTooltip" id="30"/>
+		</InputField>
+		<InputField name="ДнейУПодрядчикаПорог" id="31">
+			<DataPath>ДнейУПодрядчикаПорог</DataPath>
+			<ContextMenu name="ДнейУПодрядчикаПорогКонтекстноеМеню" id="32"/>
+			<ExtendedTooltip name="ДнейУПодрядчикаПорогExtendedTooltip" id="33"/>
+		</InputField>
+		<Button name="КнопкаСохранить" id="34">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.Сохранить</CommandName>
+			<Title>
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Сохранить</v8:content>
+			</v8:item>
+			</Title>
+			<ExtendedTooltip name="КнопкаСохранитьExtendedTooltip" id="35"/>
+		</Button>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.НастройкиУчета</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="ЧислоМесяцевРасхода" id="2">
+			<Title>
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Число месяцев расхода</v8:content>
+			</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ГоризонтПланированияМесяцев" id="3">
+			<Title>
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Горизонт планирования, месяцев</v8:content>
+			</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ЭтикеткаШиринаМм" id="4">
+			<Title>
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Ширина этикетки, мм</v8:content>
+			</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ЭтикеткаВысотаМм" id="5">
+			<Title>
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Высота этикетки, мм</v8:content>
+			</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ЭтикеткаКолонок" id="6">
+			<Title>
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Колонок этикеток на листе</v8:content>
+			</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ЭтикеткаРядов" id="7">
+			<Title>
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Рядов этикеток на листе</v8:content>
+			</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ЭтикеткаПолеСлеваМм" id="8">
+			<Title>
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Поле слева, мм</v8:content>
+			</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ЭтикеткаПолеСверхуМм" id="9">
+			<Title>
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Поле сверху, мм</v8:content>
+			</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ЭтикеткаПолеСправаМм" id="10">
+			<Title>
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Поле справа, мм</v8:content>
+			</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ЭтикеткаПолеСнизуМм" id="11">
+			<Title>
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Поле снизу, мм</v8:content>
+			</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ДнейУПодрядчикаПорог" id="12">
+			<Title>
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Порог дней у подрядчика</v8:content>
+			</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Сохранить" id="1">
+			<Title>
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Сохранить</v8:content>
+			</v8:item>
+			</Title>
+			<Action>Сохранить</Action>
+		</Command>
+	</Commands>
+</Form>

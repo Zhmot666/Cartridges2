@@ -44,6 +44,18 @@
 				</InputField>
 			</ChildItems>
 		</Table>
+		<InputField name="Источник" id="900">
+			<DataPath>Объект.Источник</DataPath>
+			<ReadOnly>true</ReadOnly>
+			<ContextMenu name="ИсточникКонтекстноеМеню" id="901"/>
+			<ExtendedTooltip name="ИсточникExtendedTooltip" id="902"/>
+		</InputField>
+		<InputField name="Автор" id="903">
+			<DataPath>Объект.Автор</DataPath>
+			<ReadOnly>true</ReadOnly>
+			<ContextMenu name="АвторКонтекстноеМеню" id="904"/>
+			<ExtendedTooltip name="АвторExtendedTooltip" id="905"/>
+		</InputField>
 	</ChildItems>
 	<Attributes>
 		<Attribute name="Объект" id="1">
