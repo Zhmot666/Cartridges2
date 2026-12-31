@@ -1,0 +1,165 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="AfterWrite">ПослеЗаписи</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="ШтрихкодСканера" id="1">
+			<DataPath>ШтрихкодСканера</DataPath>
+			<ContextMenu name="ШтрихкодСканераКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="ШтрихкодСканераExtendedTooltip" id="3"/>
+			<Events>
+				<Event name="OnChange">ШтрихкодСканераПриИзменении</Event>
+			</Events>
+		</InputField>
+		<InputField name="Склад" id="4">
+			<DataPath>Объект.Склад</DataPath>
+			<ContextMenu name="СкладКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="СкладExtendedTooltip" id="6"/>
+		</InputField>
+		<InputField name="Комментарий" id="7">
+			<DataPath>Объект.Комментарий</DataPath>
+			<ContextMenu name="КомментарийКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="КомментарийExtendedTooltip" id="9"/>
+		</InputField>
+		<Table name="Принтеры" id="10">
+			<DataPath>Объект.Принтеры</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ПринтерыКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="ПринтерыExtendedTooltip" id="12"/>
+			<AutoCommandBar name="ПринтерыКоманднаяПанель" id="13">
+				<ExtendedTooltip name="ПринтерыКоманднаяПанельExtendedTooltip" id="14"/>
+			</AutoCommandBar>
+			<Events>
+				<Event name="OnChange">ПринтерыПриИзменении</Event>
+			</Events>
+			<ChildItems>
+				<InputField name="ПринтерыШтрихкод" id="15">
+					<DataPath>Объект.Принтеры.Штрихкод</DataPath>
+					<ContextMenu name="ПринтерыШтрихкодКонтекстноеМеню" id="16"/>
+					<ExtendedTooltip name="ПринтерыШтрихкодExtendedTooltip" id="17"/>
+				</InputField>
+				<InputField name="ПринтерыМодель" id="18">
+					<DataPath>Объект.Принтеры.Модель</DataPath>
+					<ContextMenu name="ПринтерыМодельКонтекстноеМеню" id="19"/>
+					<ExtendedTooltip name="ПринтерыМодельExtendedTooltip" id="20"/>
+				</InputField>
+				<InputField name="ПринтерыСерийныйНомер" id="21">
+					<DataPath>Объект.Принтеры.СерийныйНомер</DataPath>
+					<ContextMenu name="ПринтерыСерийныйНомерКонтекстноеМеню" id="22"/>
+					<ExtendedTooltip name="ПринтерыСерийныйНомерExtendedTooltip" id="23"/>
+				</InputField>
+				<InputField name="ПринтерыИнвентарныйНомер" id="24">
+					<DataPath>Объект.Принтеры.ИнвентарныйНомер</DataPath>
+					<ContextMenu name="ПринтерыИнвентарныйНомерКонтекстноеМеню" id="25"/>
+					<ExtendedTooltip name="ПринтерыИнвентарныйНомерExtendedTooltip" id="26"/>
+				</InputField>
+				<InputField name="ПринтерыПомещение" id="27">
+					<DataPath>Объект.Принтеры.Помещение</DataPath>
+					<ContextMenu name="ПринтерыПомещениеКонтекстноеМеню" id="28"/>
+					<ExtendedTooltip name="ПринтерыПомещениеExtendedTooltip" id="29"/>
+				</InputField>
+				<InputField name="ПринтерыПодразделение" id="30">
+					<DataPath>Объект.Принтеры.Подразделение</DataPath>
+					<ContextMenu name="ПринтерыПодразделениеКонтекстноеМеню" id="31"/>
+					<ExtendedTooltip name="ПринтерыПодразделениеExtendedTooltip" id="32"/>
+				</InputField>
+				<InputField name="ПринтерыОтветственный" id="33">
+					<DataPath>Объект.Принтеры.Ответственный</DataPath>
+					<ContextMenu name="ПринтерыОтветственныйКонтекстноеМеню" id="34"/>
+					<ExtendedTooltip name="ПринтерыОтветственныйExtendedTooltip" id="35"/>
+				</InputField>
+				<InputField name="ПринтерыДатаВвода" id="36">
+					<DataPath>Объект.Принтеры.ДатаВвода</DataPath>
+					<ContextMenu name="ПринтерыДатаВводаКонтекстноеМеню" id="37"/>
+					<ExtendedTooltip name="ПринтерыДатаВводаExtendedTooltip" id="38"/>
+				</InputField>
+				<InputField name="ПринтерыПринтер" id="39">
+					<DataPath>Объект.Принтеры.Принтер</DataPath>
+					<ContextMenu name="ПринтерыПринтерКонтекстноеМеню" id="40"/>
+					<ExtendedTooltip name="ПринтерыПринтерExtendedTooltip" id="41"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+		<Table name="Картриджи" id="42">
+			<DataPath>Объект.Картриджи</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="КартриджиКонтекстноеМеню" id="43"/>
+			<ExtendedTooltip name="КартриджиExtendedTooltip" id="44"/>
+			<AutoCommandBar name="КартриджиКоманднаяПанель" id="45">
+				<ExtendedTooltip name="КартриджиКоманднаяПанельExtendedTooltip" id="46"/>
+			</AutoCommandBar>
+			<Events>
+				<Event name="OnChange">КартриджиПриИзменении</Event>
+			</Events>
+			<ChildItems>
+				<InputField name="КартриджиШтрихкод" id="47">
+					<DataPath>Объект.Картриджи.Штрихкод</DataPath>
+					<ContextMenu name="КартриджиШтрихкодКонтекстноеМеню" id="48"/>
+					<ExtendedTooltip name="КартриджиШтрихкодExtendedTooltip" id="49"/>
+				</InputField>
+				<InputField name="КартриджиМодель" id="50">
+					<DataPath>Объект.Картриджи.Модель</DataPath>
+					<ContextMenu name="КартриджиМодельКонтекстноеМеню" id="51"/>
+					<ExtendedTooltip name="КартриджиМодельExtendedTooltip" id="52"/>
+				</InputField>
+				<InputField name="КартриджиСтатус" id="53">
+					<DataPath>Объект.Картриджи.Статус</DataPath>
+					<ContextMenu name="КартриджиСтатусКонтекстноеМеню" id="54"/>
+					<ExtendedTooltip name="КартриджиСтатусExtendedTooltip" id="55"/>
+				</InputField>
+				<InputField name="КартриджиЧислоЗаправок" id="56">
+					<DataPath>Объект.Картриджи.ЧислоЗаправок</DataPath>
+					<ContextMenu name="КартриджиЧислоЗаправокКонтекстноеМеню" id="57"/>
+					<ExtendedTooltip name="КартриджиЧислоЗаправокExtendedTooltip" id="58"/>
+				</InputField>
+				<InputField name="КартриджиПодрядчик" id="59">
+					<DataPath>Объект.Картриджи.Подрядчик</DataPath>
+					<ContextMenu name="КартриджиПодрядчикКонтекстноеМеню" id="60"/>
+					<ExtendedTooltip name="КартриджиПодрядчикExtendedTooltip" id="61"/>
+				</InputField>
+				<InputField name="КартриджиПринтер" id="62">
+					<DataPath>Объект.Картриджи.Принтер</DataPath>
+					<ContextMenu name="КартриджиПринтерКонтекстноеМеню" id="63"/>
+					<ExtendedTooltip name="КартриджиПринтерExtendedTooltip" id="64"/>
+				</InputField>
+				<InputField name="КартриджиСлот" id="65">
+					<DataPath>Объект.Картриджи.Слот</DataPath>
+					<ContextMenu name="КартриджиСлотКонтекстноеМеню" id="66"/>
+					<ExtendedTooltip name="КартриджиСлотExtendedTooltip" id="67"/>
+				</InputField>
+				<InputField name="КартриджиКартридж" id="68">
+					<DataPath>Объект.Картриджи.Картридж</DataPath>
+					<ContextMenu name="КартриджиКартриджКонтекстноеМеню" id="69"/>
+					<ExtendedTooltip name="КартриджиКартриджExtendedTooltip" id="70"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.ВводНачальныхОстатков</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="ШтрихкодСканера" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Штрихкод</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>32</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+</Form>
