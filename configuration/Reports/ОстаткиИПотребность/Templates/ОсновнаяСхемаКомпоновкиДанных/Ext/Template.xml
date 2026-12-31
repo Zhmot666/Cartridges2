@@ -1,0 +1,287 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dataSource>
+		<name>ИсточникДанных1</name>
+		<dataSourceType>Local</dataSourceType>
+	</dataSource>
+	<dataSet xsi:type="DataSetQuery">
+		<name>НаборДанных1</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Модель</dataPath>
+			<field>Модель</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Модель</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>НаСкладе</dataPath>
+			<field>НаСкладе</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>На складе</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Установлено</dataPath>
+			<field>Установлено</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Установлено</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Пустые</dataPath>
+			<field>Пустые</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пустые</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>УПодрядчика</dataPath>
+			<field>УПодрядчика</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>У подрядчика</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СреднийРасходВМесяц</dataPath>
+			<field>СреднийРасходВМесяц</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Средний расход в месяц</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Потребность</dataPath>
+			<field>Потребность</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Потребность</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ
+	Модели.Ссылка КАК Модель,
+	СУММА(ВЫБОР
+			КОГДА Состояние.Статус = ЗНАЧЕНИЕ(Перечисление.СтатусыКартриджей.НаСкладе)
+				ТОГДА 1
+			ИНАЧЕ 0
+		КОНЕЦ) КАК НаСкладе,
+	СУММА(ВЫБОР
+			КОГДА Состояние.Статус = ЗНАЧЕНИЕ(Перечисление.СтатусыКартриджей.Установлен)
+				ТОГДА 1
+			ИНАЧЕ 0
+		КОНЕЦ) КАК Установлено,
+	СУММА(ВЫБОР
+			КОГДА Состояние.Статус = ЗНАЧЕНИЕ(Перечисление.СтатусыКартриджей.Пустой)
+				ТОГДА 1
+			ИНАЧЕ 0
+		КОНЕЦ) КАК Пустые,
+	СУММА(ВЫБОР
+			КОГДА Состояние.Статус = ЗНАЧЕНИЕ(Перечисление.СтатусыКартриджей.УПодрядчика)
+				ТОГДА 1
+			ИНАЧЕ 0
+		КОНЕЦ) КАК УПодрядчика,
+	ЕСТЬNULL(Расход.КоличествоСобытий, 0) / ВЫБОР
+		КОГДА &amp;ЧислоМесяцевРасхода = 0
+			ТОГДА 1
+		ИНАЧЕ &amp;ЧислоМесяцевРасхода
+	КОНЕЦ КАК СреднийРасходВМесяц,
+	ЕСТЬNULL(Расход.КоличествоСобытий, 0) / ВЫБОР
+		КОГДА &amp;ЧислоМесяцевРасхода = 0
+			ТОГДА 1
+		ИНАЧЕ &amp;ЧислоМесяцевРасхода
+	КОНЕЦ * &amp;ГоризонтПланированияМесяцев - (СУММА(ВЫБОР
+			КОГДА Состояние.Статус = ЗНАЧЕНИЕ(Перечисление.СтатусыКартриджей.НаСкладе)
+				ТОГДА 1
+			ИНАЧЕ 0
+		КОНЕЦ) + СУММА(ВЫБОР
+			КОГДА Состояние.Статус = ЗНАЧЕНИЕ(Перечисление.СтатусыКартриджей.УПодрядчика)
+				ТОГДА 1
+			ИНАЧЕ 0
+		КОНЕЦ)) КАК Потребность
+ИЗ
+	Справочник.МоделиКартриджей КАК Модели
+		ЛЕВОЕ СОЕДИНЕНИЕ Справочник.Картриджи КАК Картриджи
+		ПО Картриджи.Модель = Модели.Ссылка
+			И НЕ Картриджи.ПометкаУдаления
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.СостояниеКартриджей КАК Состояние
+		ПО Состояние.Картридж = Картриджи.Ссылка
+		ЛЕВОЕ СОЕДИНЕНИЕ (ВЫБРАТЬ
+			События.Модель КАК Модель,
+			СУММА(События.Количество) КАК КоличествоСобытий
+		ИЗ
+			(ВЫБРАТЬ
+				Замена.НовыйКартридж.Модель КАК Модель,
+				1 КАК Количество
+			ИЗ
+				Документ.ЗаменаКартриджа КАК Замена
+			ГДЕ
+				Замена.Проведен
+				И Замена.Дата МЕЖДУ &amp;НачалоПериода И &amp;КонецПериода
+			
+			ОБЪЕДИНИТЬ ВСЕ
+			
+			ВЫБРАТЬ
+				Снятие.Картридж.Модель,
+				1
+			ИЗ
+				Документ.СнятиеКартриджа КАК Снятие
+			ГДЕ
+				Снятие.Проведен
+				И Снятие.Дата МЕЖДУ &amp;НачалоПериода И &amp;КонецПериода) КАК События
+		СГРУППИРОВАТЬ ПО
+			События.Модель) КАК Расход
+		ПО Расход.Модель = Модели.Ссылка
+ГДЕ
+	НЕ Модели.ПометкаУдаления
+
+СГРУППИРОВАТЬ ПО
+	Модели.Ссылка,
+	Расход.КоличествоСобытий</query>
+	</dataSet>
+	<totalField>
+		<dataPath>НаСкладе</dataPath>
+		<expression>Сумма(НаСкладе)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>Установлено</dataPath>
+		<expression>Сумма(Установлено)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>Пустые</dataPath>
+		<expression>Сумма(Пустые)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>УПодрядчика</dataPath>
+		<expression>Сумма(УПодрядчика)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>Потребность</dataPath>
+		<expression>Сумма(Потребность)</expression>
+	</totalField>
+	<parameter>
+		<name>НачалоПериода</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Начало периода</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<useRestriction>false</useRestriction>
+		<availableAsField>false</availableAsField>
+		<use>Always</use>
+	</parameter>
+	<parameter>
+		<name>КонецПериода</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Конец периода</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<useRestriction>false</useRestriction>
+		<availableAsField>false</availableAsField>
+		<use>Always</use>
+	</parameter>
+	<parameter>
+		<name>ЧислоМесяцевРасхода</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Число месяцев расхода</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:decimal</v8:Type>
+			<v8:NumberQualifiers>
+				<v8:Digits>10</v8:Digits>
+				<v8:FractionDigits>0</v8:FractionDigits>
+				<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+			</v8:NumberQualifiers>
+		</valueType>
+		<value xsi:type="xs:decimal">6</value>
+		<useRestriction>false</useRestriction>
+		<availableAsField>false</availableAsField>
+		<use>Always</use>
+	</parameter>
+	<parameter>
+		<name>ГоризонтПланированияМесяцев</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Горизонт планирования</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:decimal</v8:Type>
+			<v8:NumberQualifiers>
+				<v8:Digits>10</v8:Digits>
+				<v8:FractionDigits>0</v8:FractionDigits>
+				<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+			</v8:NumberQualifiers>
+		</valueType>
+		<value xsi:type="xs:decimal">2</value>
+		<useRestriction>false</useRestriction>
+		<availableAsField>false</availableAsField>
+		<use>Always</use>
+	</parameter>
+	<settingsVariant>
+		<dcsset:name>Основной</dcsset:name>
+		<dcsset:presentation xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Основной</v8:content>
+			</v8:item>
+		</dcsset:presentation>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:selection>
+				<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+			</dcsset:selection>
+
+			<dcsset:outputParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>МакетОформления</dcscor:parameter>
+					<dcscor:value xsi:type="xs:string">ОформлениеОтчетовБежевый</dcscor:value>
+				</dcscor:item>
+			</dcsset:outputParameters>
+			<dcsset:item xsi:type="dcsset:StructureItemGroup">
+				<dcsset:order>
+					<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+				</dcsset:order>
+				<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+				</dcsset:selection>
+			</dcsset:item>
+		</dcsset:settings>
+	</settingsVariant>
+</DataCompositionSchema>

@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<DataProcessor uuid="85f179e0-d229-4d7f-a244-79794cc09a0c">
+		<InternalInfo>
+			<xr:GeneratedType name="DataProcessorObject.МобильныйКонтур" category="Object">
+				<xr:TypeId>4c61d205-ada6-4533-be25-39caa24ae671</xr:TypeId>
+				<xr:ValueId>2654de34-587e-41e8-89b9-d7485f428e64</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DataProcessorManager.МобильныйКонтур" category="Manager">
+				<xr:TypeId>cf4e5cff-2634-4fb5-9103-afcbf6fefc7e</xr:TypeId>
+				<xr:ValueId>5c3b6d57-a312-4996-8a08-0a1cf910c7e7</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>МобильныйКонтур</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Мобильный контур</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment>Формы мобильного клиента для сценариев ТЗ.</Comment>
+			<UseStandardCommands>true</UseStandardCommands>
+			<DefaultForm>DataProcessor.МобильныйКонтур.Form.ФормаГлавная</DefaultForm>
+			<AuxiliaryForm/>
+			<IncludeHelpInContents>false</IncludeHelpInContents>
+			<ExtendedPresentation/>
+			<Explanation/>
+		</Properties>
+		<ChildObjects>
+			<Form>ФормаГлавная</Form>
+			<Form>ФормаЗамены</Form>
+			<Form>ФормаУстановки</Form>
+			<Form>ФормаИзъятия</Form>
+			<Form>ФормаПередачи</Form>
+			<Form>ФормаПриема</Form>
+			<Form>ФормаКарточки</Form>
+		</ChildObjects>
+	</DataProcessor>
+</MetaDataObject>
