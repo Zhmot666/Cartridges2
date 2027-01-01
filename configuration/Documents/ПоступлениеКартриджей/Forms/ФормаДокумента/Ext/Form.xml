@@ -6,18 +6,9 @@
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
 		<Event name="AfterWrite">ПослеЗаписи</Event>
-		<Event name="OnOpen">ПриОткрытии</Event>
 		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
 	</Events>
 	<ChildItems>
-		<InputField name="ШтрихкодСканера" id="1">
-			<DataPath>ШтрихкодСканера</DataPath>
-			<ContextMenu name="ШтрихкодСканераКонтекстноеМеню" id="2"/>
-			<ExtendedTooltip name="ШтрихкодСканераExtendedTooltip" id="3"/>
-			<Events>
-				<Event name="OnChange">ШтрихкодСканераПриИзменении</Event>
-			</Events>
-		</InputField>
 		<InputField name="Склад" id="4">
 			<DataPath>Объект.Склад</DataPath>
 			<ContextMenu name="СкладКонтекстноеМеню" id="5"/>
@@ -81,6 +72,17 @@
 				</InputField>
 			</ChildItems>
 		</Table>
+		<Button name="КнопкаПечатьЭтикеток" id="40">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.ПечатьЭтикеток</CommandName>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Печать этикеток</v8:content>
+				</v8:item>
+			</Title>
+			<ExtendedTooltip name="КнопкаПечатьЭтикетокExtendedTooltip" id="41"/>
+		</Button>
 		<Table name="СозданныеКартриджи" id="16">
 			<DataPath>Объект.СозданныеКартриджи</DataPath>
 			<RowFilter xsi:nil="true"/>
@@ -153,20 +155,22 @@
 			</Type>
 			<MainAttribute>true</MainAttribute>
 		</Attribute>
-		<Attribute name="ШтрихкодСканера" id="2">
+	</Attributes>
+	<Commands>
+		<Command name="ПечатьЭтикеток" id="1">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Штрихкод</v8:content>
+					<v8:content>Печать этикеток</v8:content>
 				</v8:item>
 			</Title>
-			<Type>
-				<v8:Type>xs:string</v8:Type>
-				<v8:StringQualifiers>
-					<v8:Length>32</v8:Length>
-					<v8:AllowedLength>Variable</v8:AllowedLength>
-				</v8:StringQualifiers>
-			</Type>
-		</Attribute>
-	</Attributes>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Печать этикеток картриджей этого поступления</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПечатьЭтикеток</Action>
+		</Command>
+	</Commands>
 </Form>
