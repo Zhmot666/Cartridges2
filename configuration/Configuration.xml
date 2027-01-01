@@ -76,7 +76,10 @@
 			<DefaultDataHistoryVersionDifferencesForm/>
 			<DefaultCollaborationSystemUsersChoiceForm/>
 			<RequiredMobileApplicationPermissions>
-				<app:permission>Multimedia</app:permission>
+				<app:permission>
+					<app:permission>Multimedia</app:permission>
+					<app:use>true</app:use>
+				</app:permission>
 			</RequiredMobileApplicationPermissions>
 			<UsedMobileApplicationFunctionalities>
 				<app:functionality>
@@ -261,7 +264,7 @@
 			<InterfaceCompatibilityMode>Taxi</InterfaceCompatibilityMode>
 			<DatabaseTablespacesUseMode>DontUse</DatabaseTablespacesUseMode>
 			<CompatibilityMode>Version8_3_27</CompatibilityMode>
-			<DefaultConstantsForm/>
+			<DefaultConstantsForm>CommonForm.ФормаКонстант</DefaultConstantsForm>
 		</Properties>
 		<ChildObjects>
 			<Language>Русский</Language>
@@ -294,6 +297,7 @@
 			<Constant>ЭтикеткаПолеСправаМм</Constant>
 			<Constant>ЭтикеткаПолеСнизуМм</Constant>
 			<Constant>ДнейУПодрядчикаПорог</Constant>
+			<CommonForm>ФормаКонстант</CommonForm>
 			<Catalog>Картриджи</Catalog>
 			<Catalog>МоделиКартриджей</Catalog>
 			<Catalog>МоделиПринтеров</Catalog>

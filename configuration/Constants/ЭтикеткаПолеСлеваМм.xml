@@ -33,7 +33,7 @@
 				</v8:NumberQualifiers>
 			</Type>
 			<UseStandardCommands>true</UseStandardCommands>
-			<DefaultForm>Constant.ЭтикеткаПолеСлеваМм.Form.ФормаКонстанты</DefaultForm>
+			<DefaultForm>CommonForm.ФормаКонстант</DefaultForm>
 			<ExtendedPresentation/>
 			<Explanation/>
 			<PasswordMode>false</PasswordMode>
@@ -59,8 +59,5 @@
 			<UpdateDataHistoryImmediatelyAfterWrite>false</UpdateDataHistoryImmediatelyAfterWrite>
 			<ExecuteAfterWriteDataHistoryVersionProcessing>false</ExecuteAfterWriteDataHistoryVersionProcessing>
 		</Properties>
-		<ChildObjects>
-			<Form>ФормаКонстанты</Form>
-		</ChildObjects>
 	</Constant>
 </MetaDataObject>
