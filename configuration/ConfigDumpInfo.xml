@@ -8,6 +8,8 @@
 			<Metadata name="Catalog.Картриджи.Attribute.Модель" id="be2bbb3a-e83b-4722-a9fa-933fdefb505a"/>
 			<Metadata name="Catalog.Картриджи.Attribute.Производитель" id="171c9ca4-cd48-4aaf-9b23-1b6737d1c8ef"/>
 		</Metadata>
+		<Metadata name="Catalog.Картриджи.Form.ФормаВыбора" id="6f3c8a21-9b44-4d7e-8a11-2c9e0f1a4b02" configVersion="0000000000000000000000000000000000000000"/>
+		<Metadata name="Catalog.Картриджи.Form.ФормаВыбора.Form" id="6f3c8a21-9b44-4d7e-8a11-2c9e0f1a4b02.0" configVersion="0000000000000000000000000000000000000000"/>
 		<Metadata name="Catalog.Картриджи.ManagerModule" id="1630cbdb-ce4b-427a-9d39-0721f569fa9a.3" configVersion="6105c886b40f1f4fab347a92cd96382b00000000"/>
 		<Metadata name="Catalog.Картриджи.ObjectModule" id="1630cbdb-ce4b-427a-9d39-0721f569fa9a.0" configVersion="da8b394ff1c4274096b8d26f0326138700000000"/>
 		<Metadata name="Catalog.МоделиКартриджей" id="6eec2071-717f-45eb-b0d9-379dac7e3256" configVersion="4b084f6f22f5204fad84f7b0a806c26600000000">
@@ -41,6 +43,8 @@
 			<Metadata name="Catalog.Принтеры.Attribute.Ответственный" id="d9f2f385-61a6-4c63-b2a7-995bbd559dd5"/>
 			<Metadata name="Catalog.Принтеры.Attribute.Подразделение" id="e97a5967-707e-4603-b376-c11878bfc33e"/>
 		</Metadata>
+		<Metadata name="Catalog.Принтеры.Form.ФормаВыбора" id="6f3c8a21-9b44-4d7e-8a11-2c9e0f1a4b01" configVersion="0000000000000000000000000000000000000000"/>
+		<Metadata name="Catalog.Принтеры.Form.ФормаВыбора.Form" id="6f3c8a21-9b44-4d7e-8a11-2c9e0f1a4b01.0" configVersion="0000000000000000000000000000000000000000"/>
 		<Metadata name="Catalog.Принтеры.Form.ФормаЭлемента" id="a2f93902-64ed-4040-b62d-339154459935" configVersion="9e57e9b08e920b4b82aa86a5e0f01cf800000000"/>
 		<Metadata name="Catalog.Принтеры.Form.ФормаЭлемента.Form" id="a2f93902-64ed-4040-b62d-339154459935.0" configVersion="598e21cd0e56f54fa3a376d1d2786e8100000000"/>
 		<Metadata name="Catalog.Принтеры.ManagerModule" id="e00267b8-3283-488d-86a1-265f777cee2d.3" configVersion="e9e225fdc6d98649bd5c3feac5ba447700000000"/>

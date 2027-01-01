@@ -18,14 +18,29 @@
 				<Event name="OnChange">ШтрихкодСканераПриИзменении</Event>
 			</Events>
 		</InputField>
-		<InputField name="Принтер" id="4">
-			<DataPath>Объект.Принтер</DataPath>
-			<ContextMenu name="ПринтерКонтекстноеМеню" id="5"/>
-			<ExtendedTooltip name="ПринтерExtendedTooltip" id="6"/>
-			<Events>
-				<Event name="OnChange">ПринтерПриИзменении</Event>
-			</Events>
-		</InputField>
+		<UsualGroup name="ГруппаПринтер" id="20">
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаПринтерExtendedTooltip" id="21"/>
+			<ChildItems>
+				<InputField name="Принтер" id="4">
+					<DataPath>Объект.Принтер</DataPath>
+					<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
+					<ContextMenu name="ПринтерКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="ПринтерExtendedTooltip" id="6"/>
+					<Events>
+						<Event name="OnChange">ПринтерПриИзменении</Event>
+					</Events>
+				</InputField>
+				<LabelField name="СведенияПринтера" id="22">
+					<DataPath>СведенияПринтера</DataPath>
+					<TitleLocation>None</TitleLocation>
+					<ContextMenu name="СведенияПринтераКонтекстноеМеню" id="23"/>
+					<ExtendedTooltip name="СведенияПринтераExtendedTooltip" id="24"/>
+				</LabelField>
+			</ChildItems>
+		</UsualGroup>
 		<InputField name="Слот" id="7">
 			<DataPath>Объект.Слот</DataPath>
 			<ContextMenu name="СлотКонтекстноеМеню" id="8"/>
@@ -34,14 +49,29 @@
 				<Event name="OnChange">СлотПриИзменении</Event>
 			</Events>
 		</InputField>
-		<InputField name="Картридж" id="10">
-			<DataPath>Объект.Картридж</DataPath>
-			<ContextMenu name="КартриджКонтекстноеМеню" id="11"/>
-			<ExtendedTooltip name="КартриджExtendedTooltip" id="12"/>
-			<Events>
-				<Event name="OnChange">КартриджПриИзменении</Event>
-			</Events>
-		</InputField>
+		<UsualGroup name="ГруппаКартридж" id="25">
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаКартриджExtendedTooltip" id="26"/>
+			<ChildItems>
+				<InputField name="Картридж" id="10">
+					<DataPath>Объект.Картридж</DataPath>
+					<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
+					<ContextMenu name="КартриджКонтекстноеМеню" id="11"/>
+					<ExtendedTooltip name="КартриджExtendedTooltip" id="12"/>
+					<Events>
+						<Event name="OnChange">КартриджПриИзменении</Event>
+					</Events>
+				</InputField>
+				<LabelField name="СведенияКартриджа" id="27">
+					<DataPath>СведенияКартриджа</DataPath>
+					<TitleLocation>None</TitleLocation>
+					<ContextMenu name="СведенияКартриджаКонтекстноеМеню" id="28"/>
+					<ExtendedTooltip name="СведенияКартриджаExtendedTooltip" id="29"/>
+				</LabelField>
+			</ChildItems>
+		</UsualGroup>
 		<InputField name="Комментарий" id="13">
 			<DataPath>Объект.Комментарий</DataPath>
 			<ContextMenu name="КомментарийКонтекстноеМеню" id="14"/>
@@ -66,6 +96,36 @@
 				<v8:Type>cfg:DocumentObject.УстановкаКартриджа</v8:Type>
 			</Type>
 			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="СведенияПринтера" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сведения о принтере</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="СведенияКартриджа" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Модель картриджа</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
 		</Attribute>
 		<Attribute name="ШтрихкодСканера" id="2">
 			<Title>
