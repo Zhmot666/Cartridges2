@@ -6,6 +6,7 @@
 			<Metadata name="Catalog.Картриджи.Attribute.Статус" id="30c58b7a-ce76-405b-9470-9cff42e2e91d"/>
 			<Metadata name="Catalog.Картриджи.Attribute.Штрихкод" id="36d10492-e4f8-4ea1-b39a-67a3f83fa269"/>
 			<Metadata name="Catalog.Картриджи.Attribute.Модель" id="be2bbb3a-e83b-4722-a9fa-933fdefb505a"/>
+			<Metadata name="Catalog.Картриджи.Attribute.Производитель" id="171c9ca4-cd48-4aaf-9b23-1b6737d1c8ef"/>
 		</Metadata>
 		<Metadata name="Catalog.Картриджи.ManagerModule" id="1630cbdb-ce4b-427a-9d39-0721f569fa9a.3" configVersion="6105c886b40f1f4fab347a92cd96382b00000000"/>
 		<Metadata name="Catalog.Картриджи.ObjectModule" id="1630cbdb-ce4b-427a-9d39-0721f569fa9a.0" configVersion="da8b394ff1c4274096b8d26f0326138700000000"/>
@@ -175,6 +176,7 @@
 			<Metadata name="Document.ПоступлениеКартриджей.TabularSection.СозданныеКартриджи" id="93bd4ee3-2630-408f-8b74-923251a4eaca"/>
 			<Metadata name="Document.ПоступлениеКартриджей.Attribute.Комментарий" id="949c4667-d393-423e-8bfd-2609aebe59a5"/>
 			<Metadata name="Document.ПоступлениеКартриджей.TabularSection.Картриджи.Attribute.Модель" id="9b3d6f20-1e84-4c57-8a09-7d2f5c1e0b46"/>
+			<Metadata name="Document.ПоступлениеКартриджей.TabularSection.Картриджи.Attribute.Производитель" id="f80e0f3d-a449-4cd0-9f11-22a5014fac3b"/>
 			<Metadata name="Document.ПоступлениеКартриджей.Attribute.Источник" id="9a334764-aa8c-4e8f-b78d-240e64698c0e"/>
 			<Metadata name="Document.ПоступлениеКартриджей.Attribute.Модель" id="cd048109-8481-46d9-99a7-88448d9345d7"/>
 			<Metadata name="Document.ПоступлениеКартриджей.Attribute.Количество" id="d5fddbb2-1d9b-4b37-ad2d-b0dbd092acce"/>
@@ -245,6 +247,12 @@
 		<Metadata name="Enum.РезультатыОбслуживания" id="b76b7222-a816-4029-887c-995a4f26d35c" configVersion="d7342527bcd5b8449912fac4741664c400000000">
 			<Metadata name="Enum.РезультатыОбслуживания.EnumValue.Списан" id="160475d1-d584-4b9a-8fdf-1d79ff224bf0"/>
 			<Metadata name="Enum.РезультатыОбслуживания.EnumValue.Готов" id="f5ac7147-1453-4a4a-ac06-b089c8955891"/>
+		</Metadata>
+		<Metadata name="Enum.ЦветаКартриджей" id="7abe56b5-8f38-4b81-98c2-010da18bb3ff" configVersion="0000000000000000000000000000000000000000">
+			<Metadata name="Enum.ЦветаКартриджей.EnumValue.Голубой" id="2dfa52d0-e3e3-45eb-acaf-c8b19f38c4b3"/>
+			<Metadata name="Enum.ЦветаКартриджей.EnumValue.Пурпурный" id="a5f8d65c-1e89-4e47-91be-ac76d8da85d6"/>
+			<Metadata name="Enum.ЦветаКартриджей.EnumValue.Желтый" id="987c210f-4356-4ae6-86b0-1e19c4edb588"/>
+			<Metadata name="Enum.ЦветаКартриджей.EnumValue.Черный" id="5634ffab-dc75-426f-8195-c255fc6f87df"/>
 		</Metadata>
 		<Metadata name="Enum.СтатусыКартриджей" id="99b69fa7-3d4b-4222-8209-4096da7e48b8" configVersion="e08badb0461a524cad23c2b55932d08a00000000">
 			<Metadata name="Enum.СтатусыКартриджей.EnumValue.Брак" id="001c699a-01dc-4e60-8e69-5e3e7b17aa3a"/>
