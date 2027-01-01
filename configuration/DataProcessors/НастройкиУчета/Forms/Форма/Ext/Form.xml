@@ -64,10 +64,10 @@
 			<Type>UsualButton</Type>
 			<CommandName>Form.Command.Сохранить</CommandName>
 			<Title>
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Сохранить</v8:content>
-			</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить</v8:content>
+				</v8:item>
 			</Title>
 			<ExtendedTooltip name="КнопкаСохранитьExtendedTooltip" id="35"/>
 		</Button>
@@ -81,10 +81,10 @@
 		</Attribute>
 		<Attribute name="ЧислоМесяцевРасхода" id="2">
 			<Title>
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Число месяцев расхода</v8:content>
-			</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Число месяцев расхода</v8:content>
+				</v8:item>
 			</Title>
 			<Type>
 				<v8:Type>xs:decimal</v8:Type>
@@ -97,10 +97,10 @@
 		</Attribute>
 		<Attribute name="ГоризонтПланированияМесяцев" id="3">
 			<Title>
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Горизонт планирования, месяцев</v8:content>
-			</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Горизонт планирования, месяцев</v8:content>
+				</v8:item>
 			</Title>
 			<Type>
 				<v8:Type>xs:decimal</v8:Type>
@@ -113,10 +113,10 @@
 		</Attribute>
 		<Attribute name="ЭтикеткаШиринаМм" id="4">
 			<Title>
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Ширина этикетки, мм</v8:content>
-			</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ширина этикетки, мм</v8:content>
+				</v8:item>
 			</Title>
 			<Type>
 				<v8:Type>xs:decimal</v8:Type>
@@ -129,10 +129,10 @@
 		</Attribute>
 		<Attribute name="ЭтикеткаВысотаМм" id="5">
 			<Title>
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Высота этикетки, мм</v8:content>
-			</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Высота этикетки, мм</v8:content>
+				</v8:item>
 			</Title>
 			<Type>
 				<v8:Type>xs:decimal</v8:Type>
@@ -145,10 +145,10 @@
 		</Attribute>
 		<Attribute name="ЭтикеткаКолонок" id="6">
 			<Title>
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Колонок этикеток на листе</v8:content>
-			</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Колонок этикеток на листе</v8:content>
+				</v8:item>
 			</Title>
 			<Type>
 				<v8:Type>xs:decimal</v8:Type>
@@ -161,10 +161,10 @@
 		</Attribute>
 		<Attribute name="ЭтикеткаРядов" id="7">
 			<Title>
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Рядов этикеток на листе</v8:content>
-			</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Рядов этикеток на листе</v8:content>
+				</v8:item>
 			</Title>
 			<Type>
 				<v8:Type>xs:decimal</v8:Type>
@@ -177,10 +177,10 @@
 		</Attribute>
 		<Attribute name="ЭтикеткаПолеСлеваМм" id="8">
 			<Title>
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Поле слева, мм</v8:content>
-			</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Поле слева, мм</v8:content>
+				</v8:item>
 			</Title>
 			<Type>
 				<v8:Type>xs:decimal</v8:Type>
@@ -193,10 +193,10 @@
 		</Attribute>
 		<Attribute name="ЭтикеткаПолеСверхуМм" id="9">
 			<Title>
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Поле сверху, мм</v8:content>
-			</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Поле сверху, мм</v8:content>
+				</v8:item>
 			</Title>
 			<Type>
 				<v8:Type>xs:decimal</v8:Type>
@@ -209,10 +209,10 @@
 		</Attribute>
 		<Attribute name="ЭтикеткаПолеСправаМм" id="10">
 			<Title>
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Поле справа, мм</v8:content>
-			</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Поле справа, мм</v8:content>
+				</v8:item>
 			</Title>
 			<Type>
 				<v8:Type>xs:decimal</v8:Type>
@@ -225,10 +225,10 @@
 		</Attribute>
 		<Attribute name="ЭтикеткаПолеСнизуМм" id="11">
 			<Title>
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Поле снизу, мм</v8:content>
-			</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Поле снизу, мм</v8:content>
+				</v8:item>
 			</Title>
 			<Type>
 				<v8:Type>xs:decimal</v8:Type>
@@ -241,10 +241,10 @@
 		</Attribute>
 		<Attribute name="ДнейУПодрядчикаПорог" id="12">
 			<Title>
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Порог дней у подрядчика</v8:content>
-			</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Порог дней у подрядчика</v8:content>
+				</v8:item>
 			</Title>
 			<Type>
 				<v8:Type>xs:decimal</v8:Type>
@@ -259,10 +259,10 @@
 	<Commands>
 		<Command name="Сохранить" id="1">
 			<Title>
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Сохранить</v8:content>
-			</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить</v8:content>
+				</v8:item>
 			</Title>
 			<Action>Сохранить</Action>
 		</Command>

@@ -67,10 +67,10 @@
 			<Type>UsualButton</Type>
 			<CommandName>Form.Command.ДобавитьКартриджи</CommandName>
 			<Title>
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Добавить картриджи</v8:content>
-			</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить картриджи</v8:content>
+				</v8:item>
 			</Title>
 			<ExtendedTooltip name="КнопкаДобавитьКартриджиExtendedTooltip" id="35"/>
 		</Button>
@@ -78,10 +78,10 @@
 			<Type>UsualButton</Type>
 			<CommandName>Form.Command.ДобавитьПринтеры</CommandName>
 			<Title>
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Добавить принтеры</v8:content>
-			</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить принтеры</v8:content>
+				</v8:item>
 			</Title>
 			<ExtendedTooltip name="КнопкаДобавитьПринтерыExtendedTooltip" id="37"/>
 		</Button>
@@ -89,10 +89,10 @@
 			<Type>UsualButton</Type>
 			<CommandName>Form.Command.Печать</CommandName>
 			<Title>
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Печать</v8:content>
-			</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Печать</v8:content>
+				</v8:item>
 			</Title>
 			<ExtendedTooltip name="КнопкаПечатьExtendedTooltip" id="39"/>
 		</Button>
@@ -100,10 +100,32 @@
 			<DataPath>ОбъектыПечати</DataPath>
 			<RowFilter xsi:nil="true"/>
 			<ContextMenu name="ОбъектыПечатиКонтекстноеМеню" id="41"/>
+			<AutoCommandBar name="ОбъектыПечатиКоманднаяПанель" id="43"/>
 			<ExtendedTooltip name="ОбъектыПечатиExtendedTooltip" id="42"/>
-			<AutoCommandBar name="ОбъектыПечатиКоманднаяПанель" id="43">
-				<ExtendedTooltip name="ОбъектыПечатиКоманднаяПанельExtendedTooltip" id="44"/>
-			</AutoCommandBar>
+			<SearchStringAddition name="ОбъектыПечатиСтрокаПоиска" id="73">
+				<AdditionSource>
+					<Item>ОбъектыПечати</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ОбъектыПечатиСтрокаПоискаКонтекстноеМеню" id="74"/>
+				<ExtendedTooltip name="ОбъектыПечатиСтрокаПоискаРасширеннаяПодсказка" id="75"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ОбъектыПечатиСостояниеПросмотра" id="76">
+				<AdditionSource>
+					<Item>ОбъектыПечати</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ОбъектыПечатиСостояниеПросмотраКонтекстноеМеню" id="77"/>
+				<ExtendedTooltip name="ОбъектыПечатиСостояниеПросмотраРасширеннаяПодсказка" id="78"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ОбъектыПечатиУправлениеПоиском" id="79">
+				<AdditionSource>
+					<Item>ОбъектыПечати</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ОбъектыПечатиУправлениеПоискомКонтекстноеМеню" id="80"/>
+				<ExtendedTooltip name="ОбъектыПечатиУправлениеПоискомРасширеннаяПодсказка" id="81"/>
+			</SearchControlAddition>
 			<ChildItems>
 				<InputField name="ОбъектыПечатиВид" id="45">
 					<DataPath>ОбъектыПечати.Вид</DataPath>
@@ -155,10 +177,10 @@
 		</Attribute>
 		<Attribute name="ЧислоКопий" id="2">
 			<Title>
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Число копий</v8:content>
-			</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Число копий</v8:content>
+				</v8:item>
 			</Title>
 			<Type>
 				<v8:Type>xs:decimal</v8:Type>
@@ -171,10 +193,10 @@
 		</Attribute>
 		<Attribute name="НачатьСПозиции" id="3">
 			<Title>
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Начать с позиции</v8:content>
-			</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Начать с позиции</v8:content>
+				</v8:item>
 			</Title>
 			<Type>
 				<v8:Type>xs:decimal</v8:Type>
@@ -187,10 +209,10 @@
 		</Attribute>
 		<Attribute name="ШиринаМм" id="4">
 			<Title>
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Ширина, мм</v8:content>
-			</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ширина, мм</v8:content>
+				</v8:item>
 			</Title>
 			<Type>
 				<v8:Type>xs:decimal</v8:Type>
@@ -203,10 +225,10 @@
 		</Attribute>
 		<Attribute name="ВысотаМм" id="5">
 			<Title>
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Высота, мм</v8:content>
-			</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Высота, мм</v8:content>
+				</v8:item>
 			</Title>
 			<Type>
 				<v8:Type>xs:decimal</v8:Type>
@@ -219,10 +241,10 @@
 		</Attribute>
 		<Attribute name="Колонок" id="6">
 			<Title>
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Колонок</v8:content>
-			</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Колонок</v8:content>
+				</v8:item>
 			</Title>
 			<Type>
 				<v8:Type>xs:decimal</v8:Type>
@@ -235,10 +257,10 @@
 		</Attribute>
 		<Attribute name="Рядов" id="7">
 			<Title>
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Рядов</v8:content>
-			</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Рядов</v8:content>
+				</v8:item>
 			</Title>
 			<Type>
 				<v8:Type>xs:decimal</v8:Type>
@@ -251,10 +273,10 @@
 		</Attribute>
 		<Attribute name="ПолеСлеваМм" id="8">
 			<Title>
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Поле слева, мм</v8:content>
-			</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Поле слева, мм</v8:content>
+				</v8:item>
 			</Title>
 			<Type>
 				<v8:Type>xs:decimal</v8:Type>
@@ -267,10 +289,10 @@
 		</Attribute>
 		<Attribute name="ПолеСверхуМм" id="9">
 			<Title>
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Поле сверху, мм</v8:content>
-			</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Поле сверху, мм</v8:content>
+				</v8:item>
 			</Title>
 			<Type>
 				<v8:Type>xs:decimal</v8:Type>
@@ -283,10 +305,10 @@
 		</Attribute>
 		<Attribute name="ПолеСправаМм" id="10">
 			<Title>
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Поле справа, мм</v8:content>
-			</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Поле справа, мм</v8:content>
+				</v8:item>
 			</Title>
 			<Type>
 				<v8:Type>xs:decimal</v8:Type>
@@ -299,10 +321,10 @@
 		</Attribute>
 		<Attribute name="ПолеСнизуМм" id="11">
 			<Title>
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Поле снизу, мм</v8:content>
-			</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Поле снизу, мм</v8:content>
+				</v8:item>
 			</Title>
 			<Type>
 				<v8:Type>xs:decimal</v8:Type>
@@ -315,10 +337,10 @@
 		</Attribute>
 		<Attribute name="ШтрихкодСканера" id="12">
 			<Title>
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Штрихкод</v8:content>
-			</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Штрихкод</v8:content>
+				</v8:item>
 			</Title>
 			<Type>
 				<v8:Type>xs:string</v8:Type>
@@ -330,21 +352,21 @@
 		</Attribute>
 		<Attribute name="ТабличныйДокумент" id="13">
 			<Title>
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Этикетки</v8:content>
-			</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Этикетки</v8:content>
+				</v8:item>
 			</Title>
 			<Type>
-				<v8:Type>v8ui:SpreadsheetDocument</v8:Type>
+				<v8:Type xmlns:mxl="http://v8.1c.ru/8.2/data/spreadsheet">mxl:SpreadsheetDocument</v8:Type>
 			</Type>
 		</Attribute>
 		<Attribute name="ОбъектыПечати" id="14">
 			<Title>
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Объекты печати</v8:content>
-			</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Объекты печати</v8:content>
+				</v8:item>
 			</Title>
 			<Type>
 				<v8:Type>v8:ValueTable</v8:Type>
@@ -352,10 +374,10 @@
 			<Columns>
 				<Column name="Вид" id="1">
 					<Title>
-					<v8:item>
-						<v8:lang>ru</v8:lang>
-						<v8:content>Вид</v8:content>
-					</v8:item>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Вид</v8:content>
+						</v8:item>
 					</Title>
 					<Type>
 						<v8:Type>xs:string</v8:Type>
@@ -367,10 +389,10 @@
 				</Column>
 				<Column name="Ссылка" id="2">
 					<Title>
-					<v8:item>
-						<v8:lang>ru</v8:lang>
-						<v8:content>Объект</v8:content>
-					</v8:item>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Объект</v8:content>
+						</v8:item>
 					</Title>
 					<Type>
 						<v8:Type>xs:string</v8:Type>
@@ -382,10 +404,10 @@
 				</Column>
 				<Column name="Штрихкод" id="3">
 					<Title>
-					<v8:item>
-						<v8:lang>ru</v8:lang>
-						<v8:content>Штрихкод</v8:content>
-					</v8:item>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Штрихкод</v8:content>
+						</v8:item>
 					</Title>
 					<Type>
 						<v8:Type>xs:string</v8:Type>
@@ -397,10 +419,10 @@
 				</Column>
 				<Column name="Модель" id="4">
 					<Title>
-					<v8:item>
-						<v8:lang>ru</v8:lang>
-						<v8:content>Модель</v8:content>
-					</v8:item>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Модель</v8:content>
+						</v8:item>
 					</Title>
 					<Type>
 						<v8:Type>xs:string</v8:Type>
@@ -412,10 +434,10 @@
 				</Column>
 				<Column name="Дополнительно" id="5">
 					<Title>
-					<v8:item>
-						<v8:lang>ru</v8:lang>
-						<v8:content>Цвет / инв. номер</v8:content>
-					</v8:item>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Цвет / инв. номер</v8:content>
+						</v8:item>
 					</Title>
 					<Type>
 						<v8:Type>xs:string</v8:Type>
@@ -427,10 +449,10 @@
 				</Column>
 				<Column name="Копий" id="6">
 					<Title>
-					<v8:item>
-						<v8:lang>ru</v8:lang>
-						<v8:content>Копий</v8:content>
-					</v8:item>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Копий</v8:content>
+						</v8:item>
 					</Title>
 					<Type>
 						<v8:Type>xs:decimal</v8:Type>
@@ -443,10 +465,10 @@
 				</Column>
 				<Column name="Картридж" id="7">
 					<Title>
-					<v8:item>
-						<v8:lang>ru</v8:lang>
-						<v8:content>Картридж</v8:content>
-					</v8:item>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Картридж</v8:content>
+						</v8:item>
 					</Title>
 					<Type>
 						<v8:Type>cfg:CatalogRef.Картриджи</v8:Type>
@@ -454,10 +476,10 @@
 				</Column>
 				<Column name="Принтер" id="8">
 					<Title>
-					<v8:item>
-						<v8:lang>ru</v8:lang>
-						<v8:content>Принтер</v8:content>
-					</v8:item>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Принтер</v8:content>
+						</v8:item>
 					</Title>
 					<Type>
 						<v8:Type>cfg:CatalogRef.Принтеры</v8:Type>
@@ -469,28 +491,28 @@
 	<Commands>
 		<Command name="ДобавитьКартриджи" id="1">
 			<Title>
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Добавить картриджи</v8:content>
-			</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить картриджи</v8:content>
+				</v8:item>
 			</Title>
 			<Action>ДобавитьКартриджи</Action>
 		</Command>
 		<Command name="ДобавитьПринтеры" id="2">
 			<Title>
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Добавить принтеры</v8:content>
-			</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить принтеры</v8:content>
+				</v8:item>
 			</Title>
 			<Action>ДобавитьПринтеры</Action>
 		</Command>
 		<Command name="Печать" id="3">
 			<Title>
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Печать</v8:content>
-			</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Печать</v8:content>
+				</v8:item>
 			</Title>
 			<Action>Печать</Action>
 		</Command>

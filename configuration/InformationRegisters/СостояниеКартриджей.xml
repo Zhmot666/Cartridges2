@@ -124,10 +124,10 @@
 					</Synonym>
 					<Comment/>
 					<Type>
-						<v8:Type>cfg:CatalogRef.Склады</v8:Type>
-						<v8:Type>cfg:CatalogRef.Принтеры</v8:Type>
-						<v8:Type>cfg:CatalogRef.Подрядчики</v8:Type>
 						<v8:Type>cfg:CatalogRef.Помещения</v8:Type>
+						<v8:Type>cfg:CatalogRef.Склады</v8:Type>
+						<v8:Type>cfg:CatalogRef.Подрядчики</v8:Type>
+						<v8:Type>cfg:CatalogRef.Принтеры</v8:Type>
 					</Type>
 					<PasswordMode>false</PasswordMode>
 					<Format/>

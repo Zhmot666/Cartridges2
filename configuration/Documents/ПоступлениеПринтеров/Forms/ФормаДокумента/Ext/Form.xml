@@ -1,10 +1,13 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
-		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
-		<Event name="OnOpen">ПриОткрытии</Event>
 		<Event name="AfterWrite">ПослеЗаписи</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
 	</Events>
 	<ChildItems>
 		<InputField name="ШтрихкодСканера" id="1">
@@ -54,10 +57,32 @@
 			<DataPath>Объект.Принтеры</DataPath>
 			<RowFilter xsi:nil="true"/>
 			<ContextMenu name="ПринтерыКонтекстноеМеню" id="26"/>
+			<AutoCommandBar name="ПринтерыКоманднаяПанель" id="28"/>
 			<ExtendedTooltip name="ПринтерыExtendedTooltip" id="27"/>
-			<AutoCommandBar name="ПринтерыКоманднаяПанель" id="28">
-				<ExtendedTooltip name="ПринтерыКоманднаяПанельExtendedTooltip" id="29"/>
-			</AutoCommandBar>
+			<SearchStringAddition name="ПринтерыСтрокаПоиска" id="906">
+				<AdditionSource>
+					<Item>Принтеры</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ПринтерыСтрокаПоискаКонтекстноеМеню" id="907"/>
+				<ExtendedTooltip name="ПринтерыСтрокаПоискаРасширеннаяПодсказка" id="908"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ПринтерыСостояниеПросмотра" id="909">
+				<AdditionSource>
+					<Item>Принтеры</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ПринтерыСостояниеПросмотраКонтекстноеМеню" id="910"/>
+				<ExtendedTooltip name="ПринтерыСостояниеПросмотраРасширеннаяПодсказка" id="911"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ПринтерыУправлениеПоиском" id="912">
+				<AdditionSource>
+					<Item>Принтеры</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ПринтерыУправлениеПоискомКонтекстноеМеню" id="913"/>
+				<ExtendedTooltip name="ПринтерыУправлениеПоискомРасширеннаяПодсказка" id="914"/>
+			</SearchControlAddition>
 			<Events>
 				<Event name="OnChange">ПринтерыПриИзменении</Event>
 			</Events>

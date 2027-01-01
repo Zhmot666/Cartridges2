@@ -170,70 +170,6 @@
 					<DataHistory>Use</DataHistory>
 				</Properties>
 			</Attribute>
-			<TabularSection uuid="bb1eaf4a-3c1d-4354-a9e4-b62bc6b04ca3">
-				<InternalInfo>
-					<xr:GeneratedType name="DocumentTabularSection.ПередачаНаЗаправку.Картриджи" category="TabularSection">
-						<xr:TypeId>4f42d332-cf18-4665-ab90-85eda33552da</xr:TypeId>
-						<xr:ValueId>764a9845-a903-40cd-980f-cec5e892d07e</xr:ValueId>
-					</xr:GeneratedType>
-					<xr:GeneratedType name="DocumentTabularSectionRow.ПередачаНаЗаправку.Картриджи" category="TabularSectionRow">
-						<xr:TypeId>a2c37c07-3bd2-4f54-8b2e-593422837c05</xr:TypeId>
-						<xr:ValueId>ea4d1600-fa3c-47c7-8b32-337e0f7ee99c</xr:ValueId>
-					</xr:GeneratedType>
-				</InternalInfo>
-				<Properties>
-					<Name>Картриджи</Name>
-					<Synonym>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Картриджи</v8:content>
-						</v8:item>
-					</Synonym>
-					<Comment/>
-					<ToolTip/>
-					<FillChecking>DontCheck</FillChecking>
-					<LineNumberLength>5</LineNumberLength>
-				</Properties>
-				<ChildObjects>
-					<Attribute uuid="41d2cc7b-fec6-498d-89e0-3786bdbecc4c">
-						<Properties>
-							<Name>Картридж</Name>
-							<Synonym>
-								<v8:item>
-									<v8:lang>ru</v8:lang>
-									<v8:content>Картридж</v8:content>
-								</v8:item>
-							</Synonym>
-							<Comment/>
-							<Type>
-								<v8:Type>cfg:CatalogRef.Картриджи</v8:Type>
-							</Type>
-							<PasswordMode>false</PasswordMode>
-							<Format/>
-							<EditFormat/>
-							<ToolTip/>
-							<MarkNegatives>false</MarkNegatives>
-							<Mask/>
-							<MultiLine>false</MultiLine>
-							<ExtendedEdit>false</ExtendedEdit>
-							<MinValue xsi:nil="true"/>
-							<MaxValue xsi:nil="true"/>
-							<FillChecking>ShowError</FillChecking>
-							<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
-							<ChoiceParameterLinks/>
-							<ChoiceParameters/>
-							<QuickChoice>Auto</QuickChoice>
-							<CreateOnInput>Auto</CreateOnInput>
-							<ChoiceForm/>
-							<LinkByType/>
-							<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
-							<Indexing>DontIndex</Indexing>
-							<FullTextSearch>Use</FullTextSearch>
-							<DataHistory>Use</DataHistory>
-						</Properties>
-					</Attribute>
-				</ChildObjects>
-			</TabularSection>
 			<Attribute uuid="a7bf9365-9e5d-47d2-b8c0-f6aae0eff89c">
 				<Properties>
 					<Name>Источник</Name>
@@ -317,6 +253,70 @@
 				</Properties>
 			</Attribute>
 			<Form>ФормаДокумента</Form>
+			<TabularSection uuid="bb1eaf4a-3c1d-4354-a9e4-b62bc6b04ca3">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.ПередачаНаЗаправку.Картриджи" category="TabularSection">
+						<xr:TypeId>4f42d332-cf18-4665-ab90-85eda33552da</xr:TypeId>
+						<xr:ValueId>764a9845-a903-40cd-980f-cec5e892d07e</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.ПередачаНаЗаправку.Картриджи" category="TabularSectionRow">
+						<xr:TypeId>a2c37c07-3bd2-4f54-8b2e-593422837c05</xr:TypeId>
+						<xr:ValueId>ea4d1600-fa3c-47c7-8b32-337e0f7ee99c</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<Name>Картриджи</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Картриджи</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<ToolTip/>
+					<FillChecking>DontCheck</FillChecking>
+					<LineNumberLength>5</LineNumberLength>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="41d2cc7b-fec6-498d-89e0-3786bdbecc4c">
+						<Properties>
+							<Name>Картридж</Name>
+							<Synonym>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Картридж</v8:content>
+								</v8:item>
+							</Synonym>
+							<Comment/>
+							<Type>
+								<v8:Type>cfg:CatalogRef.Картриджи</v8:Type>
+							</Type>
+							<PasswordMode>false</PasswordMode>
+							<Format/>
+							<EditFormat/>
+							<ToolTip/>
+							<MarkNegatives>false</MarkNegatives>
+							<Mask/>
+							<MultiLine>false</MultiLine>
+							<ExtendedEdit>false</ExtendedEdit>
+							<MinValue xsi:nil="true"/>
+							<MaxValue xsi:nil="true"/>
+							<FillChecking>ShowError</FillChecking>
+							<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+							<ChoiceParameterLinks/>
+							<ChoiceParameters/>
+							<QuickChoice>Auto</QuickChoice>
+							<CreateOnInput>Auto</CreateOnInput>
+							<ChoiceForm/>
+							<LinkByType/>
+							<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+							<Indexing>DontIndex</Indexing>
+							<FullTextSearch>Use</FullTextSearch>
+							<DataHistory>Use</DataHistory>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
 		</ChildObjects>
 	</Document>
 </MetaDataObject>

@@ -1,100 +1,318 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
 	<ConfigVersions>
-		<Metadata name="Configuration.УчетКартриджей" id="931c6dda-c7f9-4b54-aa45-d04396ac919b" configVersion="596756ec8a8c57c38eb48f256788f1a628ef186900000000"/>
-		<Metadata name="Language.Русский" id="9da5a497-c667-4282-b495-d8cc5bebe234" configVersion="a591ceef64d0ea1be208e95a588d0281a94552be00000000"/>
-		<Metadata name="Subsystem.Документы" id="f24092d5-7af1-4049-ba70-3ed184bcc553" configVersion="55682d1afd678e0f8f1b4088fe83de8ff0dd971700000000"/>
-		<Metadata name="Subsystem.Справочники" id="ccaa9f9a-f147-4fc9-bc55-3ade2daebe3b" configVersion="5c7062dcaac0f480833aa7be8382edf4775e5a4800000000"/>
-		<Metadata name="Subsystem.РегистрыСведений" id="e6bfba67-86f2-4c38-bd73-9a66081c3582" configVersion="7aa31f94153107fd1e770da2e18b1d32cb532bb900000000"/>
-		<Metadata name="CommonModule.КодификацияШтрихкодов" id="e5642298-8e2b-440d-b755-7ae4e0a00fb4" configVersion="32e3abf2774703434894ee3c74f49582ab33f0ab00000000"/>
-		<Metadata name="CommonModule.УчетКартриджей" id="f61286f2-6ed2-4ba1-8dbc-62fdfc3d16f5" configVersion="35830c1ffc27e2b55bc498f593b060549841f96a00000000"/>
-		<Metadata name="CommonModule.УчетКартриджейКлиент" id="87ff0617-ccb1-407e-a206-de27d7525781" configVersion="3b1fb78a4bab47d653781aebcc4cc4ae58a9564100000000"/>
-		<Metadata name="Catalog.Картриджи" id="1630cbdb-ce4b-427a-9d39-0721f569fa9a" configVersion="86653d6dd74ba8c950603a4b500d35a9f34aca7e00000000"/>
-		<Metadata name="Catalog.МоделиКартриджей" id="6eec2071-717f-45eb-b0d9-379dac7e3256" configVersion="35c5df14d679c4fefb29de2764b268089d2d730400000000"/>
-		<Metadata name="Catalog.МоделиПринтеров" id="b43863a4-917b-4782-b43a-af507f7f0089" configVersion="7a9a537b4c41c0d9120935e548a44172586c855300000000"/>
-		<Metadata name="Catalog.Подразделения" id="b1230fbb-8a96-43ba-8c54-1413823cc252" configVersion="f0ad1472f253121eecf97d89e3e0e973c8cef8bf00000000"/>
-		<Metadata name="Catalog.Подрядчики" id="f73ff021-9624-4634-85fd-172a2c8dd71c" configVersion="352d01630328f26b3ac66b32e2a581017439031900000000"/>
-		<Metadata name="Catalog.Помещения" id="3840b9bc-8217-4307-97f8-a4b7a370487b" configVersion="e61062f27ed1e11852507ec18069ef511a34d05f00000000"/>
-		<Metadata name="Catalog.Принтеры" id="e00267b8-3283-488d-86a1-265f777cee2d" configVersion="4a6756144d8bdbb49b6e77f370daa4105484365400000000"/>
-		<Metadata name="Catalog.Принтеры.Form.ФормаЭлемента" id="a2f93902-64ed-4040-b62d-339154459935" configVersion="cdfa108a81ce8b254977956a2b441b3b3811e47c00000000"/>
-		<Metadata name="Catalog.Склады" id="622491c6-12ff-451f-a7c2-a781756cd66b" configVersion="485cac0af7eb81c59bac330be9947079c33753f800000000"/>
-		<Metadata name="Catalog.Сотрудники" id="bb4fbe8a-04f1-45bb-b085-f4f2d7abe1fe" configVersion="ccddbfd8e576dfea2fe96d9f95c10edbfd886cf300000000"/>
-		<Metadata name="Document.ПоступлениеКартриджей" id="bf884705-a7bb-4b54-a618-313ccd883959" configVersion="4e1723b5bc121629a6cd7fa53be3ea25dbf66ddf00000000"/>
-		<Metadata name="Document.ПоступлениеКартриджей.Form.ФормаДокумента" id="a9e1ea7c-0de6-4488-b19a-ca68ca95b6c2" configVersion="cc163afefca71182a7658e13525686dc71b20b7500000000"/>
-		<Metadata name="Document.ПоступлениеПринтеров" id="9243ccc7-912a-43c2-8384-bbe1e114268a" configVersion="1854d9037dfa982eae5ff9bd4947e07ef6ab24d000000000"/>
-		<Metadata name="Document.ПоступлениеПринтеров.Form.ФормаДокумента" id="54c5f4ed-7154-41a3-ad11-67b911a5080c" configVersion="4fd3f2598df6921d1d1a2c2d6f70566430a5e1ea00000000"/>
-		<Metadata name="Document.УстановкаКартриджа" id="f4045181-fa5e-4131-8606-f08a9e072aef" configVersion="a78bae91d89fd17123ff547904c8ca281a543ae600000000"/>
-		<Metadata name="Document.УстановкаКартриджа.Form.ФормаДокумента" id="29369ea2-e9aa-48f2-932f-52d18563ff1a" configVersion="a6812064cfb9c96d827d107c347eb9650a357e1b00000000"/>
-		<Metadata name="Document.ЗаменаКартриджа" id="596a7f4d-3b3f-4631-9f70-5c22784b0a59" configVersion="62aeeb2e9fd3342db46f295c06a536cfadee0bf100000000"/>
-		<Metadata name="Document.ЗаменаКартриджа.Form.ФормаДокумента" id="76da5298-f8de-40a2-9a36-01df20822f9d" configVersion="fe12ea397fb9595c40296eccf6ae00141fca73b000000000"/>
-		<Metadata name="Document.СнятиеКартриджа" id="ff92198f-ab85-4a16-b989-a387c9cc121c" configVersion="bbec2dc4b0bd57538460cc0889831d27dbc460d600000000"/>
-		<Metadata name="Document.СнятиеКартриджа.Form.ФормаДокумента" id="107e1a18-a114-469e-aca8-e420321ac86c" configVersion="c18dd06dfda03172210f33f30070a72873f2c88100000000"/>
-		<Metadata name="Document.ПередачаНаЗаправку" id="c16edaa5-2731-4da0-9942-4bf487e42fca" configVersion="177e2592598b69a5c7d0a2123ace59deb620616200000000"/>
-		<Metadata name="Document.ПередачаНаЗаправку.Form.ФормаДокумента" id="e6cbca7d-08e8-47ab-9bc1-38a33b0812f2" configVersion="9a6f251b13d9dcebc2b6b1e80d2eaa5d2a92502700000000"/>
-		<Metadata name="Document.ВозвратСЗаправки" id="6c239248-6bcf-459e-9f1a-f5656e99695f" configVersion="f40281fe148b0630059fef2ca859cc5706dfb06600000000"/>
-		<Metadata name="Document.ВозвратСЗаправки.Form.ФормаДокумента" id="1e9559a9-51cd-4bef-8fe0-b40c673adc2a" configVersion="ab4a2d293923528d824b1d3b4958bdd431cec12000000000"/>
-		<Metadata name="Document.СписаниеКартриджей" id="32a3a4a2-632b-4bae-be88-8c0115a9988c" configVersion="3f0e121a5670d27b6d4d80aee74d77290881bb0f00000000"/>
-		<Metadata name="Document.СписаниеКартриджей.Form.ФормаДокумента" id="5132f5ec-a3b6-4630-8785-73041f449009" configVersion="fbcb39ad9a53bfa0024ff347265c67364ec58f9000000000"/>
-		<Metadata name="Document.ВводНачальныхОстатков" id="0fec0ca0-36b5-43a6-958c-6db957c91821" configVersion="ef7bc18486443b80f974e7afbf2bafdecdca51f300000000"/>
-		<Metadata name="Document.ВводНачальныхОстатков.Form.ФормаДокумента" id="6411e414-1609-4aa0-9ba5-657854705e87" configVersion="e9a868818ad52c60e6b5818a3b7661a066a77b5800000000"/>
-		<Metadata name="Enum.РезультатыОбслуживания" id="b76b7222-a816-4029-887c-995a4f26d35c" configVersion="8722c73475733cab0aeacbce54b70da7bf6bb1dd00000000"/>
-		<Metadata name="Enum.СтатусыКартриджей" id="99b69fa7-3d4b-4222-8209-4096da7e48b8" configVersion="8892ff3907d88d0b0cb9d5dc1acea80f885ac6aa00000000"/>
-		<Metadata name="InformationRegister.ИсторияОбслуживанияКартриджей" id="cf363d8f-f163-438b-8d5b-00f3c2d182f6" configVersion="19536578ba39553f7421ea29b1040061a505167600000000"/>
-		<Metadata name="InformationRegister.СостояниеКартриджей" id="6583e973-ffde-4200-9aa6-66f83cd4a8ed" configVersion="c6d6fade3e381b5342da6a05199e8610eda02c5900000000"/>
-		<Metadata name="InformationRegister.СчетчикиКодов" id="2b7006bb-2951-4234-9bc8-df2cde5492c4" configVersion="506973403a727fabe082636c94e7db671719f3ea00000000"/>
-		<Metadata name="InformationRegister.УстановленныеКартриджи" id="55dff7d1-63aa-4923-9a2c-6c206da00f61" configVersion="4b05e5739d07d3a408e65056b2d9a41fb4fe1f6600000000"/>
-		<Metadata name="Enum.ИсточникиДокументов" id="6284f9e5-5db8-4989-b771-7103f73efc73" configVersion="a6a7245a9abe4ee9bd57ca7e6c61046530f3812500000000"/>
-		<Metadata name="Constant.ЧислоМесяцевРасхода" id="2f6f0300-a991-4b03-8c44-c2252e0d3bdd" configVersion="79838a2e8a1723b0b2600f1aca395b7c0fb2367f00000000"/>
-		<Metadata name="Constant.ГоризонтПланированияМесяцев" id="18f91316-60dd-42d3-a9ce-adee468012a8" configVersion="56bfe4bd89fcdae3c14fc3b5a931d3f6a83b08eb00000000"/>
-		<Metadata name="Constant.ЭтикеткаШиринаМм" id="c00d416d-ecad-4f73-89dc-cbb5dbac0c37" configVersion="0fcfc6983914181a22b99d38543fe41a2d3d6e5200000000"/>
-		<Metadata name="Constant.ЭтикеткаВысотаМм" id="c98ef26b-c7af-4a31-a698-004c97f650a2" configVersion="d60397f32dc0a8a46d80efb60c2ff836be77c71200000000"/>
-		<Metadata name="Constant.ЭтикеткаКолонок" id="08304fba-15d2-486f-bebe-6ea47eccbf6f" configVersion="be7fd038733c7e2b26c7b294ca3e7cc1987ab96600000000"/>
-		<Metadata name="Constant.ЭтикеткаРядов" id="eb700deb-f713-4d96-b5b5-2fed17b18081" configVersion="7071a43401a78e5cd5ac8a56e028f82486a0dadb00000000"/>
-		<Metadata name="Constant.ЭтикеткаПолеСлеваМм" id="05ee9be3-f5b2-4224-9426-c6ee2fc61286" configVersion="6627a14102a6f69880375656c4cea0fd549c6a7500000000"/>
-		<Metadata name="Constant.ЭтикеткаПолеСверхуМм" id="357338d7-276e-4c51-a0ff-15e3cb1fb538" configVersion="d3b70942fd2276265ecfaa40007dd47eeeccb95d00000000"/>
-		<Metadata name="Constant.ЭтикеткаПолеСправаМм" id="f6a4fe34-f19c-4a43-aef9-985e1d3df727" configVersion="1ef0db9367987111011d2e98530cf62fe05d424b00000000"/>
-		<Metadata name="Constant.ЭтикеткаПолеСнизуМм" id="333dfe94-d7c1-4cd4-9ca9-7fb9219aa1b2" configVersion="2462f28f9f8b5589259705ebb8107eb3449bc67000000000"/>
-		<Metadata name="Constant.ДнейУПодрядчикаПорог" id="fc7ab5d2-6a36-4793-88e8-69680c85e8f6" configVersion="52ac09e19f1453b54d5d0122409b98dc39fc5be200000000"/>
-		<Metadata name="CommonModule.ПечатьЭтикетокСервер" id="785c55eb-cb1a-4297-a233-205d636725bd" configVersion="647cbbcedeb57497af820509c5b72982509b020600000000"/>
-		<Metadata name="CommonModule.ЗагрузкаНачальныхДанныхСервер" id="ce5045c5-6c8b-4b21-8ffb-c592c0409b47" configVersion="b3d151ca2c4379ef555c376a30a6834177e937b500000000"/>
-		<Metadata name="CommonModule.МобильныйКонтур" id="aa3ac57c-88ff-4451-b7ec-5b766abb02ee" configVersion="0da4294f5716e500ebc7d480fc9837922ea82be600000000"/>
-		<Metadata name="CommonModule.МобильныйКонтурКлиент" id="eb2c3fc6-e42b-48cb-ad96-bd30fecf569e" configVersion="4e4597f1df033ff2377c4aa2cdf409d4aa8e666400000000"/>
-		<Metadata name="CommonModule.НастройкиУчета" id="ef9d425e-6708-4d3f-bc4a-06ec0b879081" configVersion="08a464255c26b1003eb8e3cfdf5e69e67e75991c00000000"/>
-		<Metadata name="Role.Администратор" id="7cbae8ec-ef55-4ac4-8194-2309cf137c60" configVersion="26c275918d23fa6049d55d965cf306ae4746510e00000000"/>
-		<Metadata name="Role.ИТСпециалист" id="90b1120f-129d-4502-9203-32cf941eb672" configVersion="684c3889e818a4d344e86f9f6755fcf9e7047ef700000000"/>
-		<Metadata name="Role.Просмотр" id="fb2a9ad2-9124-42d9-a60a-1939569eae7b" configVersion="1405961ac700f10768024e94054419afbf686acc00000000"/>
-		<Metadata name="Subsystem.Обработки" id="61fd7f3c-f522-4e1f-af8e-54c6c6d5ba7b" configVersion="ce236ab74bba63054b9b4853558f91bba2c6e97b00000000"/>
-		<Metadata name="Subsystem.Отчеты" id="89c4b30a-5806-4c97-bbeb-5230cc2c7a44" configVersion="2560d17de2ac189e20c3ad1a56fe6d2abba79e0a00000000"/>
-		<Metadata name="Subsystem.Настройки" id="6f3702a4-75c6-42f6-ab9a-53b5dd843c30" configVersion="de22dd6ece7259ef1735f78f8df749c43c22d05100000000"/>
-		<Metadata name="Subsystem.МобильныйКонтур" id="fbcff9e1-47a3-4f42-8d89-bff50e574428" configVersion="4ac728425f2a5efb6dbc0a97778353081c2f0e5600000000"/>
-		<Metadata name="DataProcessor.ПечатьЭтикеток" id="68703dbb-9712-47ff-9019-7fb45814a19e" configVersion="012a38328cd1d0888a332fa29d37818e6328cde300000000"/>
-		<Metadata name="DataProcessor.ПечатьЭтикеток.Form.Форма" id="f6770d26-6e8a-43d9-8b96-fffcd16bd55a" configVersion="a44b522ccf609903fd0243eee19418405e5cb46000000000"/>
-		<Metadata name="DataProcessor.ЗагрузкаНачальныхДанных" id="5fc96222-f519-4730-9cb8-83a1da8ec938" configVersion="855606b848c569b24d95430b54742bdafaf8480800000000"/>
-		<Metadata name="DataProcessor.ЗагрузкаНачальныхДанных.Form.Форма" id="6e0cef7a-e357-4ef1-b540-921d6fd276a1" configVersion="eae7b37a6a94b424e4dbfe3fbb6cc941974fd8f900000000"/>
-		<Metadata name="DataProcessor.НастройкиУчета" id="84e35fe6-635f-424a-b41c-c946cb21ab40" configVersion="ae7783fab60bcc114c97d748c9b4be46c33daadf00000000"/>
-		<Metadata name="DataProcessor.НастройкиУчета.Form.Форма" id="7fb24174-9105-4586-a4ea-0253b73878b3" configVersion="2e4ac76096253787238c8e4f2875488d3b1c054700000000"/>
-		<Metadata name="DataProcessor.МобильныйКонтур" id="85f179e0-d229-4d7f-a244-79794cc09a0c" configVersion="8dd856c5aceea6789d549ec7aa661d416cb0259c00000000"/>
-		<Metadata name="DataProcessor.МобильныйКонтур.Form.ФормаГлавная" id="d496a926-ef44-4ab6-a4e4-8e0dcae5edac" configVersion="44dbf0f8cd215f92a5f54bc44bd1e5feb1cdcd0200000000"/>
-		<Metadata name="DataProcessor.МобильныйКонтур.Form.ФормаЗамены" id="13c49fe9-2038-40aa-800c-c636c4437243" configVersion="8ff0b921abde664bc33082eb4cc7065898ff602700000000"/>
-		<Metadata name="DataProcessor.МобильныйКонтур.Form.ФормаУстановки" id="df0ea080-5d5c-4b89-93bc-161e9e45cb9f" configVersion="984cab23d1491f53354523547b482e1b45bc342b00000000"/>
-		<Metadata name="DataProcessor.МобильныйКонтур.Form.ФормаИзъятия" id="d4254112-88a1-4fbc-9c0e-54d77e21238a" configVersion="ed82052ed6d0f1a3852a9b7bc829807b71a5d57c00000000"/>
-		<Metadata name="DataProcessor.МобильныйКонтур.Form.ФормаПередачи" id="a107be05-def1-490a-b206-fa60229b2953" configVersion="2ccde177521238dc0b63630b77413d6a2019f55c00000000"/>
-		<Metadata name="DataProcessor.МобильныйКонтур.Form.ФормаПриема" id="04b6e695-95d9-4a28-90bb-30f6495cf870" configVersion="d4daba95aae56f82f517c4aeae25c2e87e39004a00000000"/>
-		<Metadata name="DataProcessor.МобильныйКонтур.Form.ФормаКарточки" id="08525d96-3e3c-48b9-b4e8-019f212fc717" configVersion="e0dd7b2d01cc8469f916032321cb67fe61151c4700000000"/>
-		<Metadata name="Report.ОстаткиИПотребность" id="b89f9a3b-d1f2-4fe8-a023-2ec64ef09159" configVersion="592d6f83c8a3c6979047e35e4ebf71ada211f22c00000000"/>
-		<Metadata name="Report.ОстаткиИПотребность.Template.ОсновнаяСхемаКомпоновкиДанных" id="f6519b08-ee00-43c7-840e-6439d9de0178" configVersion="cc5fed572d14a8629ee7e77668a2eeaaaca2fb8b00000000"/>
-		<Metadata name="Report.РасходКартриджей" id="e7c3570b-dec6-46ab-b7c0-4ff74b165502" configVersion="bfbe2531313d7dd6bdef85286d44bf767d44dbf700000000"/>
-		<Metadata name="Report.РасходКартриджей.Template.ОсновнаяСхемаКомпоновкиДанных" id="b46caf10-924d-44a1-b1b1-be6df4480930" configVersion="90e405fe0ecffa495ee26f90e5da2288db4889b400000000"/>
-		<Metadata name="Report.ЗаменыПоПринтерам" id="df6c307a-5c5e-466a-ae41-05546512edc6" configVersion="03840cd8afeab5259c1ff3bcc8cc85d61cdca46200000000"/>
-		<Metadata name="Report.ЗаменыПоПринтерам.Template.ОсновнаяСхемаКомпоновкиДанных" id="0b23f15a-750b-453e-8df2-30e1484ccfa4" configVersion="e683f749ec2f278885827026cc94aff5d703cdcf00000000"/>
-		<Metadata name="Report.ЖурналЗаправок" id="d2d2aa94-8591-4d97-b30f-488377ec6585" configVersion="92baff419ec227ec6905d096aaf7d4156365f41700000000"/>
-		<Metadata name="Report.ЖурналЗаправок.Template.ОсновнаяСхемаКомпоновкиДанных" id="b8844894-4ead-475e-a81c-6992d499da96" configVersion="3121ac5367c9937f993dfcc7bd4561ab990f2fc400000000"/>
-		<Metadata name="Report.КартриджиУПодрядчика" id="1e04fd7e-77d7-41a3-b253-cd1c1fa86ae1" configVersion="0cf218cf8330617c1a1c7249aa2ba1eeb031d47100000000"/>
-		<Metadata name="Report.КартриджиУПодрядчика.Template.ОсновнаяСхемаКомпоновкиДанных" id="217998a0-16cd-4717-ba4f-d5ebd140b6c7" configVersion="c258d04c46adee8159e966408dd862ad014ce76c00000000"/>
-		<Metadata name="Report.РеестрПринтеров" id="5f29c442-fd9c-4469-aa49-2d194dbdd452" configVersion="e933ff228eb41c617ff978959bb127f1279b468900000000"/>
-		<Metadata name="Report.РеестрПринтеров.Template.ОсновнаяСхемаКомпоновкиДанных" id="c70a67d9-20aa-44bc-9b85-b9556c969ebf" configVersion="105616f50657ec7979aafdc5f201e3019a2a174500000000"/>
-		<Metadata name="Report.ИсторияПоКоду" id="35cde905-5591-465a-b7d7-42e2c5c45a45" configVersion="a494622772b7435d5d0549231d6facee54eec98300000000"/>
-		<Metadata name="Report.ИсторияПоКоду.Form.ФормаОтчета" id="7c1a9e44-2b6f-4d18-9a70-5e8c3f1b6d20" configVersion="b2c4e6a81d0f3957c8a1b4d6e9f20384756abcde00000000"/>
-		<Metadata name="Report.ИсторияПоКоду.Template.ОсновнаяСхемаКомпоновкиДанных" id="8b45db67-3ed5-478f-8ce8-aad295a70589" configVersion="6b6ea7074ddb7e5c6a5d4ecb3bd892fe39e6cafd00000000"/>
+		<Metadata name="Catalog.Картриджи" id="1630cbdb-ce4b-427a-9d39-0721f569fa9a" configVersion="467434d81b1c4a428a3e2b61542217a600000000">
+			<Metadata name="Catalog.Картриджи.Attribute.ЧислоЗаправок" id="0bc00c8f-7380-4d38-a877-e4641dd2a4d0"/>
+			<Metadata name="Catalog.Картриджи.Attribute.Статус" id="30c58b7a-ce76-405b-9470-9cff42e2e91d"/>
+			<Metadata name="Catalog.Картриджи.Attribute.Штрихкод" id="36d10492-e4f8-4ea1-b39a-67a3f83fa269"/>
+			<Metadata name="Catalog.Картриджи.Attribute.Модель" id="be2bbb3a-e83b-4722-a9fa-933fdefb505a"/>
+		</Metadata>
+		<Metadata name="Catalog.Картриджи.ManagerModule" id="1630cbdb-ce4b-427a-9d39-0721f569fa9a.3" configVersion="6105c886b40f1f4fab347a92cd96382b00000000"/>
+		<Metadata name="Catalog.Картриджи.ObjectModule" id="1630cbdb-ce4b-427a-9d39-0721f569fa9a.0" configVersion="da8b394ff1c4274096b8d26f0326138700000000"/>
+		<Metadata name="Catalog.МоделиКартриджей" id="6eec2071-717f-45eb-b0d9-379dac7e3256" configVersion="4b084f6f22f5204fad84f7b0a806c26600000000">
+			<Metadata name="Catalog.МоделиКартриджей.Attribute.МаксимумЗаправок" id="17f1c310-c2ad-4f36-ad40-e879ceae7584"/>
+			<Metadata name="Catalog.МоделиКартриджей.Attribute.Ресурс" id="34a93024-e6ce-4c22-9bc3-6b645cc9e326"/>
+			<Metadata name="Catalog.МоделиКартриджей.Attribute.Цвет" id="9723a96a-7ca9-40eb-8612-73e77f595994"/>
+		</Metadata>
+		<Metadata name="Catalog.МоделиПринтеров" id="b43863a4-917b-4782-b43a-af507f7f0089" configVersion="026a859a1b899348a976c2a05498fd9b00000000">
+			<Metadata name="Catalog.МоделиПринтеров.TabularSection.СовместимыеКартриджи.Attribute.Слот" id="356a5f9d-181d-40df-a959-121885faff78"/>
+			<Metadata name="Catalog.МоделиПринтеров.TabularSection.Слоты" id="3e1f0eca-d110-44ca-8382-84c2094ca482"/>
+			<Metadata name="Catalog.МоделиПринтеров.TabularSection.Слоты.Attribute.Наименование" id="a54d4653-90d4-41f4-947d-3c540ffdfbc5"/>
+			<Metadata name="Catalog.МоделиПринтеров.TabularSection.СовместимыеКартриджи.Attribute.МодельКартриджа" id="a8e61fea-3266-4b0d-8330-146840bb4891"/>
+			<Metadata name="Catalog.МоделиПринтеров.TabularSection.СовместимыеКартриджи" id="c96d3878-0a98-4f8e-a8bd-34dd0d4b562b"/>
+		</Metadata>
+		<Metadata name="Catalog.МоделиПринтеров.ObjectModule" id="b43863a4-917b-4782-b43a-af507f7f0089.0" configVersion="5cd7bf599ea8754f8a0744c5f8c3e1d400000000"/>
+		<Metadata name="Catalog.Подразделения" id="b1230fbb-8a96-43ba-8c54-1413823cc252" configVersion="d5e0030aa0c8a946a03e6f28edd9e3f400000000"/>
+		<Metadata name="Catalog.Подрядчики" id="f73ff021-9624-4634-85fd-172a2c8dd71c" configVersion="770c1bfa6ab03e42bd671f03dbb12caf00000000">
+			<Metadata name="Catalog.Подрядчики.Attribute.Контакты" id="f36c4c8d-e285-4fb9-9b89-058921e56830"/>
+		</Metadata>
+		<Metadata name="Catalog.Помещения" id="3840b9bc-8217-4307-97f8-a4b7a370487b" configVersion="a3c58bbd4528a446a46e576206d53f4d00000000">
+			<Metadata name="Catalog.Помещения.Attribute.Подразделение" id="32481549-6a1f-41ec-abab-54d0e183900f"/>
+		</Metadata>
+		<Metadata name="Catalog.Принтеры" id="e00267b8-3283-488d-86a1-265f777cee2d" configVersion="a95a3e8d6b5e8c40b127cf2bb96469a400000000">
+			<Metadata name="Catalog.Принтеры.Attribute.Модель" id="1c264fe5-2f39-47b6-8715-de009b0f301f"/>
+			<Metadata name="Catalog.Принтеры.Attribute.ДатаВвода" id="5976be38-c5da-4262-9054-06774f3bcac0"/>
+			<Metadata name="Catalog.Принтеры.Attribute.ИнвентарныйНомер" id="6ab0c3e1-c04b-49f4-9ea7-9a18c2de5533"/>
+			<Metadata name="Catalog.Принтеры.Attribute.Помещение" id="74d6d9be-29ba-4248-a850-40e31cfdb04b"/>
+			<Metadata name="Catalog.Принтеры.Attribute.СерийныйНомер" id="7807fe4c-d134-4fc2-9379-29dfb5a3379d"/>
+			<Metadata name="Catalog.Принтеры.Attribute.Штрихкод" id="9bbf7bb1-2ff1-4d56-a5a8-9a3c67486459"/>
+			<Metadata name="Catalog.Принтеры.Attribute.Ответственный" id="d9f2f385-61a6-4c63-b2a7-995bbd559dd5"/>
+			<Metadata name="Catalog.Принтеры.Attribute.Подразделение" id="e97a5967-707e-4603-b376-c11878bfc33e"/>
+		</Metadata>
+		<Metadata name="Catalog.Принтеры.Form.ФормаЭлемента" id="a2f93902-64ed-4040-b62d-339154459935" configVersion="9e57e9b08e920b4b82aa86a5e0f01cf800000000"/>
+		<Metadata name="Catalog.Принтеры.Form.ФормаЭлемента.Form" id="a2f93902-64ed-4040-b62d-339154459935.0" configVersion="598e21cd0e56f54fa3a376d1d2786e8100000000"/>
+		<Metadata name="Catalog.Принтеры.ManagerModule" id="e00267b8-3283-488d-86a1-265f777cee2d.3" configVersion="e9e225fdc6d98649bd5c3feac5ba447700000000"/>
+		<Metadata name="Catalog.Принтеры.ObjectModule" id="e00267b8-3283-488d-86a1-265f777cee2d.0" configVersion="af07f620f9bfad4e98dd0ac053693e4900000000"/>
+		<Metadata name="Catalog.Склады" id="622491c6-12ff-451f-a7c2-a781756cd66b" configVersion="a9784ef467e9484fbfe846104544fb6f00000000"/>
+		<Metadata name="Catalog.Склады.Predefined" id="622491c6-12ff-451f-a7c2-a781756cd66b.1c" configVersion="69d361405978d241a5adf1b74a00e2f700000000"/>
+		<Metadata name="Catalog.Сотрудники" id="bb4fbe8a-04f1-45bb-b085-f4f2d7abe1fe" configVersion="fd454cc01035484a9c9913b3ce40799b00000000">
+			<Metadata name="Catalog.Сотрудники.Attribute.Подразделение" id="5f91234c-a818-4b36-a449-068c9c6ff5b2"/>
+		</Metadata>
+		<Metadata name="CommonModule.ЗагрузкаНачальныхДанныхСервер" id="ce5045c5-6c8b-4b21-8ffb-c592c0409b47" configVersion="74a0ab83330938429357a1de107c29e000000000"/>
+		<Metadata name="CommonModule.ЗагрузкаНачальныхДанныхСервер.Module" id="ce5045c5-6c8b-4b21-8ffb-c592c0409b47.0" configVersion="9b078ab35f9ed84ba59696ecda0d9c7f00000000"/>
+		<Metadata name="CommonModule.КодификацияШтрихкодов" id="e5642298-8e2b-440d-b755-7ae4e0a00fb4" configVersion="0361bfaeb5f7cf48a0be97a049488da800000000"/>
+		<Metadata name="CommonModule.КодификацияШтрихкодов.Module" id="e5642298-8e2b-440d-b755-7ae4e0a00fb4.0" configVersion="2d98da0d240f184cb48db9af3209228a00000000"/>
+		<Metadata name="CommonModule.МобильныйКонтур" id="aa3ac57c-88ff-4451-b7ec-5b766abb02ee" configVersion="978ffbb53e58a24aa9f253916283dbc400000000"/>
+		<Metadata name="CommonModule.МобильныйКонтур.Module" id="aa3ac57c-88ff-4451-b7ec-5b766abb02ee.0" configVersion="c5aa3587a1536c41a3b07f316031cfa000000000"/>
+		<Metadata name="CommonModule.МобильныйКонтурКлиент" id="eb2c3fc6-e42b-48cb-ad96-bd30fecf569e" configVersion="0192afa3584cc442a8d6057c4a383dc500000000"/>
+		<Metadata name="CommonModule.МобильныйКонтурКлиент.Module" id="eb2c3fc6-e42b-48cb-ad96-bd30fecf569e.0" configVersion="79e92b8f323d1e42865476e8dc95d91c00000000"/>
+		<Metadata name="CommonModule.НастройкиУчета" id="ef9d425e-6708-4d3f-bc4a-06ec0b879081" configVersion="ac8de97ffa264b48b74ad14629abf7d500000000"/>
+		<Metadata name="CommonModule.НастройкиУчета.Module" id="ef9d425e-6708-4d3f-bc4a-06ec0b879081.0" configVersion="e0cd1447cfbfc54ab40b69c782010b8900000000"/>
+		<Metadata name="CommonModule.ПечатьЭтикетокСервер" id="785c55eb-cb1a-4297-a233-205d636725bd" configVersion="c1047b0cc5d09c4bbead1ed4082151bd00000000"/>
+		<Metadata name="CommonModule.ПечатьЭтикетокСервер.Module" id="785c55eb-cb1a-4297-a233-205d636725bd.0" configVersion="7ace73134c1537428d8a8e0d913e7c7700000000"/>
+		<Metadata name="CommonModule.УчетКартриджей" id="f61286f2-6ed2-4ba1-8dbc-62fdfc3d16f5" configVersion="305e2ea8f67ad245b279cea692cd9b2100000000"/>
+		<Metadata name="CommonModule.УчетКартриджей.Module" id="f61286f2-6ed2-4ba1-8dbc-62fdfc3d16f5.0" configVersion="b14654ce91148544beb17ead03f14cf600000000"/>
+		<Metadata name="CommonModule.УчетКартриджейКлиент" id="87ff0617-ccb1-407e-a206-de27d7525781" configVersion="086082bebc5fef49a1115f5b7cfd66f500000000"/>
+		<Metadata name="CommonModule.УчетКартриджейКлиент.Module" id="87ff0617-ccb1-407e-a206-de27d7525781.0" configVersion="c1063e7ccc80e6418453d4d059c018ae00000000"/>
+		<Metadata name="Configuration.УчетКартриджей" id="931c6dda-c7f9-4b54-aa45-d04396ac919b" configVersion="fa0109b5748d0e4f9e680c6690ed03b900000000"/>
+		<Metadata name="Configuration.УчетКартриджей.ManagedApplicationModule" id="e0f0961e-6c4b-42d0-8eeb-c4cf441f1fcd.6" configVersion="bf30a126b0c3fd429def236cdca457ad00000000"/>
+		<Metadata name="Constant.ГоризонтПланированияМесяцев" id="18f91316-60dd-42d3-a9ce-adee468012a8" configVersion="92d1c8722e06ca48bce82d1ee059727700000000"/>
+		<Metadata name="Constant.ДнейУПодрядчикаПорог" id="fc7ab5d2-6a36-4793-88e8-69680c85e8f6" configVersion="d49b4a659c744045a75567caa42c760200000000"/>
+		<Metadata name="Constant.ЧислоМесяцевРасхода" id="2f6f0300-a991-4b03-8c44-c2252e0d3bdd" configVersion="2bf6763a985add479a4b003228859dba00000000"/>
+		<Metadata name="Constant.ЭтикеткаВысотаМм" id="c98ef26b-c7af-4a31-a698-004c97f650a2" configVersion="9894a48681311843828288c3d1a7cc4f00000000"/>
+		<Metadata name="Constant.ЭтикеткаКолонок" id="08304fba-15d2-486f-bebe-6ea47eccbf6f" configVersion="9637e0dcadfc0e4db8995ee1c3fdf84400000000"/>
+		<Metadata name="Constant.ЭтикеткаПолеСверхуМм" id="357338d7-276e-4c51-a0ff-15e3cb1fb538" configVersion="ee99316401baa646b77457a2808a1a3400000000"/>
+		<Metadata name="Constant.ЭтикеткаПолеСлеваМм" id="05ee9be3-f5b2-4224-9426-c6ee2fc61286" configVersion="7bf7ef7a9175464aaacf1c328c25d6e900000000"/>
+		<Metadata name="Constant.ЭтикеткаПолеСнизуМм" id="333dfe94-d7c1-4cd4-9ca9-7fb9219aa1b2" configVersion="3ba67db6fc571947b6204fd5fd2fca0900000000"/>
+		<Metadata name="Constant.ЭтикеткаПолеСправаМм" id="f6a4fe34-f19c-4a43-aef9-985e1d3df727" configVersion="52565b04f5fd014cbd17532d6ce50ef900000000"/>
+		<Metadata name="Constant.ЭтикеткаРядов" id="eb700deb-f713-4d96-b5b5-2fed17b18081" configVersion="4feb4b65631bf94783948d0c8c38bcfc00000000"/>
+		<Metadata name="Constant.ЭтикеткаШиринаМм" id="c00d416d-ecad-4f73-89dc-cbb5dbac0c37" configVersion="0d4201ddc5d58849bcfa2c61f45d619c00000000"/>
+		<Metadata name="DataProcessor.ЗагрузкаНачальныхДанных" id="5fc96222-f519-4730-9cb8-83a1da8ec938" configVersion="34844c8f6a373847b45e868538ea431e00000000"/>
+		<Metadata name="DataProcessor.ЗагрузкаНачальныхДанных.Form.Форма" id="6e0cef7a-e357-4ef1-b540-921d6fd276a1" configVersion="5afbfcc2e8fdae46857e6fd83d56782300000000"/>
+		<Metadata name="DataProcessor.ЗагрузкаНачальныхДанных.Form.Форма.Form" id="6e0cef7a-e357-4ef1-b540-921d6fd276a1.0" configVersion="3f553466d8dd2847a98917b3e67f953a00000000"/>
+		<Metadata name="DataProcessor.МобильныйКонтур" id="85f179e0-d229-4d7f-a244-79794cc09a0c" configVersion="40c5949d5fe4084f8705b18ae45919ce00000000"/>
+		<Metadata name="DataProcessor.МобильныйКонтур.Form.ФормаГлавная" id="d496a926-ef44-4ab6-a4e4-8e0dcae5edac" configVersion="7405cc232f9ee044be3fafa00ec18cbc00000000"/>
+		<Metadata name="DataProcessor.МобильныйКонтур.Form.ФормаГлавная.Form" id="d496a926-ef44-4ab6-a4e4-8e0dcae5edac.0" configVersion="262bedf8e2697c47b0eac9ee70ca269500000000"/>
+		<Metadata name="DataProcessor.МобильныйКонтур.Form.ФормаЗамены" id="13c49fe9-2038-40aa-800c-c636c4437243" configVersion="21b9f41c0efca04a80973c04ecd19d5c00000000"/>
+		<Metadata name="DataProcessor.МобильныйКонтур.Form.ФормаЗамены.Form" id="13c49fe9-2038-40aa-800c-c636c4437243.0" configVersion="ff7fde00c20b0742b0aa6358289af19a00000000"/>
+		<Metadata name="DataProcessor.МобильныйКонтур.Form.ФормаИзъятия" id="d4254112-88a1-4fbc-9c0e-54d77e21238a" configVersion="a1cbcc6b48066b49870800ce9e8e6bde00000000"/>
+		<Metadata name="DataProcessor.МобильныйКонтур.Form.ФормаИзъятия.Form" id="d4254112-88a1-4fbc-9c0e-54d77e21238a.0" configVersion="34073a86cad0234590e3ab476407d75200000000"/>
+		<Metadata name="DataProcessor.МобильныйКонтур.Form.ФормаКарточки" id="08525d96-3e3c-48b9-b4e8-019f212fc717" configVersion="227d2744ecde014d89a2b9a6c13fd50b00000000"/>
+		<Metadata name="DataProcessor.МобильныйКонтур.Form.ФормаКарточки.Form" id="08525d96-3e3c-48b9-b4e8-019f212fc717.0" configVersion="8fb1be75fd43f8439d55d9a755e1e6de00000000"/>
+		<Metadata name="DataProcessor.МобильныйКонтур.Form.ФормаПередачи" id="a107be05-def1-490a-b206-fa60229b2953" configVersion="21d3ea23eb5943448fc355195126e6b300000000"/>
+		<Metadata name="DataProcessor.МобильныйКонтур.Form.ФормаПередачи.Form" id="a107be05-def1-490a-b206-fa60229b2953.0" configVersion="d245293f6acd994f84d7b9189f507fc800000000"/>
+		<Metadata name="DataProcessor.МобильныйКонтур.Form.ФормаПриема" id="04b6e695-95d9-4a28-90bb-30f6495cf870" configVersion="b2bda51856530a44be5df2b12bcd42da00000000"/>
+		<Metadata name="DataProcessor.МобильныйКонтур.Form.ФормаПриема.Form" id="04b6e695-95d9-4a28-90bb-30f6495cf870.0" configVersion="4015bdc853a92b48a7c85a6abc4e67e900000000"/>
+		<Metadata name="DataProcessor.МобильныйКонтур.Form.ФормаУстановки" id="df0ea080-5d5c-4b89-93bc-161e9e45cb9f" configVersion="bdeadc930edfa8419e5b5c3464726b1100000000"/>
+		<Metadata name="DataProcessor.МобильныйКонтур.Form.ФормаУстановки.Form" id="df0ea080-5d5c-4b89-93bc-161e9e45cb9f.0" configVersion="0a6d276cb3f4f64286472577b215aa9100000000"/>
+		<Metadata name="DataProcessor.НастройкиУчета" id="84e35fe6-635f-424a-b41c-c946cb21ab40" configVersion="f8efdff83b17054487e866631e9dc6f100000000"/>
+		<Metadata name="DataProcessor.НастройкиУчета.Form.Форма" id="7fb24174-9105-4586-a4ea-0253b73878b3" configVersion="b91ecacf3c05844cb35fde98463d0ba700000000"/>
+		<Metadata name="DataProcessor.НастройкиУчета.Form.Форма.Form" id="7fb24174-9105-4586-a4ea-0253b73878b3.0" configVersion="c86a9af0a9d95e4f8bf8309b3ce5cb0100000000"/>
+		<Metadata name="DataProcessor.ПечатьЭтикеток" id="68703dbb-9712-47ff-9019-7fb45814a19e" configVersion="a24b4b3b0094534fb780c0e2130d1c6500000000"/>
+		<Metadata name="DataProcessor.ПечатьЭтикеток.Form.Форма" id="f6770d26-6e8a-43d9-8b96-fffcd16bd55a" configVersion="bdc8a7fdfe2c8440be4f69c88e36dc6d00000000"/>
+		<Metadata name="DataProcessor.ПечатьЭтикеток.Form.Форма.Form" id="f6770d26-6e8a-43d9-8b96-fffcd16bd55a.0" configVersion="72fb7b1b14c2d14abe5c4099a0f4ae2c00000000"/>
+		<Metadata name="Document.ВводНачальныхОстатков" id="0fec0ca0-36b5-43a6-958c-6db957c91821" configVersion="d25720364b5ed04bb9ca3fa712a3b75a00000000">
+			<Metadata name="Document.ВводНачальныхОстатков.TabularSection.Картриджи" id="027a9209-6161-4d57-a5cf-4dd03443d6d8"/>
+			<Metadata name="Document.ВводНачальныхОстатков.TabularSection.Принтеры.Attribute.Модель" id="13167887-dfc0-4db9-93e8-d91429d41891"/>
+			<Metadata name="Document.ВводНачальныхОстатков.TabularSection.Картриджи.Attribute.Принтер" id="18718afa-ddcf-4b6a-84ab-2d8ffc5d3484"/>
+			<Metadata name="Document.ВводНачальныхОстатков.TabularSection.Картриджи.Attribute.Картридж" id="1d41583a-e009-4e35-870d-3fda984ecca7"/>
+			<Metadata name="Document.ВводНачальныхОстатков.Attribute.Комментарий" id="28d7a648-2079-402f-acf3-69241ff144bb"/>
+			<Metadata name="Document.ВводНачальныхОстатков.TabularSection.Картриджи.Attribute.Штрихкод" id="2e40c4d8-ea17-4d49-9de9-ee8b7e10f16e"/>
+			<Metadata name="Document.ВводНачальныхОстатков.TabularSection.Картриджи.Attribute.Подрядчик" id="388a7834-04dc-43ec-8901-2acf55dfb81a"/>
+			<Metadata name="Document.ВводНачальныхОстатков.TabularSection.Принтеры.Attribute.Штрихкод" id="3d7c1b5b-9b0b-4ba1-a485-1d8bd225cfd2"/>
+			<Metadata name="Document.ВводНачальныхОстатков.TabularSection.Принтеры.Attribute.Ответственный" id="425a403c-a58c-4e7d-8b5e-9269fab40683"/>
+			<Metadata name="Document.ВводНачальныхОстатков.Attribute.Источник" id="68f9d48f-1e1a-47cd-be13-c9098815cc89"/>
+			<Metadata name="Document.ВводНачальныхОстатков.TabularSection.Принтеры.Attribute.ИнвентарныйНомер" id="6a0de9cc-0835-449b-a935-40426ad2e6ca"/>
+			<Metadata name="Document.ВводНачальныхОстатков.Attribute.Автор" id="6b99a476-899a-4ece-92ef-bf9266007fc9"/>
+			<Metadata name="Document.ВводНачальныхОстатков.Attribute.Склад" id="735daf94-68a1-4e09-adcf-a94dd87b21d3"/>
+			<Metadata name="Document.ВводНачальныхОстатков.TabularSection.Принтеры.Attribute.СозданДокументом" id="7c2e1a90-6b44-4d18-9f0a-2d8c5e71b3a6"/>
+			<Metadata name="Document.ВводНачальныхОстатков.TabularSection.Принтеры.Attribute.ДатаВвода" id="8822da2d-c3bf-48e9-9855-e3ac0ee292ea"/>
+			<Metadata name="Document.ВводНачальныхОстатков.TabularSection.Принтеры.Attribute.Подразделение" id="88e80689-dfda-4b84-90eb-d19782b66619"/>
+			<Metadata name="Document.ВводНачальныхОстатков.TabularSection.Принтеры.Attribute.Помещение" id="95a37374-8a06-4d89-93d3-2264eab0115b"/>
+			<Metadata name="Document.ВводНачальныхОстатков.TabularSection.Принтеры.Attribute.СерийныйНомер" id="9879fcd2-2a4a-4e81-bcf2-71be1bddcd54"/>
+			<Metadata name="Document.ВводНачальныхОстатков.TabularSection.Картриджи.Attribute.СозданДокументом" id="9a4d6f21-0c83-4b57-8e15-6f2a9d0c4b78"/>
+			<Metadata name="Document.ВводНачальныхОстатков.TabularSection.Принтеры" id="a03ce239-d457-4ba4-be6e-75313eeb5e8b"/>
+			<Metadata name="Document.ВводНачальныхОстатков.TabularSection.Картриджи.Attribute.Модель" id="a189143d-da09-438b-8f6e-72ed9462a0ad"/>
+			<Metadata name="Document.ВводНачальныхОстатков.TabularSection.Картриджи.Attribute.Статус" id="a3ad354e-0164-4df8-ae4f-eaae8b27c155"/>
+			<Metadata name="Document.ВводНачальныхОстатков.TabularSection.Картриджи.Attribute.ЧислоЗаправок" id="b638c7a5-6cb9-4be7-9b8c-73f3822c2889"/>
+			<Metadata name="Document.ВводНачальныхОстатков.TabularSection.Картриджи.Attribute.Слот" id="e5d160fc-0129-42ef-8475-c35a8c13f7b0"/>
+			<Metadata name="Document.ВводНачальныхОстатков.TabularSection.Принтеры.Attribute.Принтер" id="f863f297-c16a-4153-aa77-c98953431482"/>
+		</Metadata>
+		<Metadata name="Document.ВводНачальныхОстатков.Form.ФормаДокумента" id="6411e414-1609-4aa0-9ba5-657854705e87" configVersion="3e3f1617b10a6441b6948c99f243475100000000"/>
+		<Metadata name="Document.ВводНачальныхОстатков.Form.ФормаДокумента.Form" id="6411e414-1609-4aa0-9ba5-657854705e87.0" configVersion="77f36604f2c09a41bdd17f58b8aca8f600000000"/>
+		<Metadata name="Document.ВводНачальныхОстатков.ObjectModule" id="0fec0ca0-36b5-43a6-958c-6db957c91821.0" configVersion="943cc1923fd594479c3f40208f0df59700000000"/>
+		<Metadata name="Document.ВозвратСЗаправки" id="6c239248-6bcf-459e-9f1a-f5656e99695f" configVersion="75250a36eaedde4da60736ea842d979000000000">
+			<Metadata name="Document.ВозвратСЗаправки.Attribute.Подрядчик" id="112408da-7b39-4ac0-b882-359152140b1c"/>
+			<Metadata name="Document.ВозвратСЗаправки.TabularSection.Картриджи" id="1ca01809-fe86-4315-a821-106c16894e3f"/>
+			<Metadata name="Document.ВозвратСЗаправки.Attribute.Автор" id="a4f83a58-9319-487a-a6cd-12c58d2f00c8"/>
+			<Metadata name="Document.ВозвратСЗаправки.Attribute.Комментарий" id="ab975ec2-a11b-4317-9b5a-11ccd6d58ea4"/>
+			<Metadata name="Document.ВозвратСЗаправки.TabularSection.Картриджи.Attribute.Картридж" id="d4cd357b-b49e-4202-9fa2-efa50a5bd64e"/>
+			<Metadata name="Document.ВозвратСЗаправки.TabularSection.Картриджи.Attribute.Результат" id="d58fbead-0eb8-4867-8c27-62cf45d9a895"/>
+			<Metadata name="Document.ВозвратСЗаправки.Attribute.Источник" id="d8e267b6-8a54-4071-a146-5f1b78826e9a"/>
+		</Metadata>
+		<Metadata name="Document.ВозвратСЗаправки.Form.ФормаДокумента" id="1e9559a9-51cd-4bef-8fe0-b40c673adc2a" configVersion="7777bd11072eef4fa37f93fbc61edfe200000000"/>
+		<Metadata name="Document.ВозвратСЗаправки.Form.ФормаДокумента.Form" id="1e9559a9-51cd-4bef-8fe0-b40c673adc2a.0" configVersion="42a467e7741bc947a88bed3ad089951e00000000"/>
+		<Metadata name="Document.ВозвратСЗаправки.ObjectModule" id="6c239248-6bcf-459e-9f1a-f5656e99695f.0" configVersion="e0ad378750b8514c917bcc3f61cefa2b00000000"/>
+		<Metadata name="Document.ЗаменаКартриджа" id="596a7f4d-3b3f-4631-9f70-5c22784b0a59" configVersion="17f824e9b7a8e44995cd3fed5525820200000000">
+			<Metadata name="Document.ЗаменаКартриджа.Attribute.Комментарий" id="10b92763-6c78-483a-813b-4f3d71cef854"/>
+			<Metadata name="Document.ЗаменаКартриджа.Attribute.Слот" id="20ef614c-f796-4f80-88da-c9fe3b17c2bf"/>
+			<Metadata name="Document.ЗаменаКартриджа.Attribute.Источник" id="2fa2a071-ff15-4c0e-9d3c-5b67aecf31e6"/>
+			<Metadata name="Document.ЗаменаКартриджа.Attribute.НовыйКартридж" id="59354c29-6338-4e6b-a3dc-51d56d65a1d0"/>
+			<Metadata name="Document.ЗаменаКартриджа.Attribute.СнятыйКартридж" id="ca801838-407d-41d0-9a55-ea7fafc03f78"/>
+			<Metadata name="Document.ЗаменаКартриджа.Attribute.Принтер" id="d2cc11a4-aa3b-49c6-a21c-855b8650e3cb"/>
+			<Metadata name="Document.ЗаменаКартриджа.Attribute.Автор" id="ee4349a7-c59f-4ffe-a281-4d05ef9101c8"/>
+		</Metadata>
+		<Metadata name="Document.ЗаменаКартриджа.Form.ФормаДокумента" id="76da5298-f8de-40a2-9a36-01df20822f9d" configVersion="0763b30434aa404a8e52dd9bb16b076800000000"/>
+		<Metadata name="Document.ЗаменаКартриджа.Form.ФормаДокумента.Form" id="76da5298-f8de-40a2-9a36-01df20822f9d.0" configVersion="98f6c73035b0694997b4f798306b147200000000"/>
+		<Metadata name="Document.ЗаменаКартриджа.ObjectModule" id="596a7f4d-3b3f-4631-9f70-5c22784b0a59.0" configVersion="a557eda5453abf4fa1ae2da1a066efd700000000"/>
+		<Metadata name="Document.ПередачаНаЗаправку" id="c16edaa5-2731-4da0-9942-4bf487e42fca" configVersion="ecaaea1166e6754fb3275c081fc4a83200000000">
+			<Metadata name="Document.ПередачаНаЗаправку.Attribute.Комментарий" id="0ea17382-529e-4cf6-a444-7b086bc3661a"/>
+			<Metadata name="Document.ПередачаНаЗаправку.TabularSection.Картриджи.Attribute.Картридж" id="41d2cc7b-fec6-498d-89e0-3786bdbecc4c"/>
+			<Metadata name="Document.ПередачаНаЗаправку.Attribute.Источник" id="a7bf9365-9e5d-47d2-b8c0-f6aae0eff89c"/>
+			<Metadata name="Document.ПередачаНаЗаправку.Attribute.Автор" id="b771ebda-ac4d-4f68-ac7d-210013ef47cb"/>
+			<Metadata name="Document.ПередачаНаЗаправку.TabularSection.Картриджи" id="bb1eaf4a-3c1d-4354-a9e4-b62bc6b04ca3"/>
+			<Metadata name="Document.ПередачаНаЗаправку.Attribute.Подрядчик" id="d0f63e89-fcd7-4bf9-b284-b10120e45d33"/>
+		</Metadata>
+		<Metadata name="Document.ПередачаНаЗаправку.Form.ФормаДокумента" id="e6cbca7d-08e8-47ab-9bc1-38a33b0812f2" configVersion="95c84adff0e9654895998f818613b8c000000000"/>
+		<Metadata name="Document.ПередачаНаЗаправку.Form.ФормаДокумента.Form" id="e6cbca7d-08e8-47ab-9bc1-38a33b0812f2.0" configVersion="8f0ad0d8a813e7408023507603263dc300000000"/>
+		<Metadata name="Document.ПередачаНаЗаправку.ObjectModule" id="c16edaa5-2731-4da0-9942-4bf487e42fca.0" configVersion="df69bf252a57be4aa5e2812c17c4947800000000"/>
+		<Metadata name="Document.ПоступлениеКартриджей" id="bf884705-a7bb-4b54-a618-313ccd883959" configVersion="b9a1a9734593bd45bc7800acb80a182300000000">
+			<Metadata name="Document.ПоступлениеКартриджей.TabularSection.СозданныеКартриджи.Attribute.Картридж" id="5a1b267d-2bc8-4797-86ea-7c82078a1b0b"/>
+			<Metadata name="Document.ПоступлениеКартриджей.Attribute.Автор" id="62038d49-7b0d-4138-b975-c5247c211db5"/>
+			<Metadata name="Document.ПоступлениеКартриджей.TabularSection.СозданныеКартриджи" id="93bd4ee3-2630-408f-8b74-923251a4eaca"/>
+			<Metadata name="Document.ПоступлениеКартриджей.Attribute.Комментарий" id="949c4667-d393-423e-8bfd-2609aebe59a5"/>
+			<Metadata name="Document.ПоступлениеКартриджей.Attribute.Источник" id="9a334764-aa8c-4e8f-b78d-240e64698c0e"/>
+			<Metadata name="Document.ПоступлениеКартриджей.Attribute.Модель" id="cd048109-8481-46d9-99a7-88448d9345d7"/>
+			<Metadata name="Document.ПоступлениеКартриджей.Attribute.Количество" id="d5fddbb2-1d9b-4b37-ad2d-b0dbd092acce"/>
+			<Metadata name="Document.ПоступлениеКартриджей.TabularSection.СозданныеКартриджи.Attribute.Штрихкод" id="d721effe-bbc8-4292-abcd-8bbcee738fe7"/>
+			<Metadata name="Document.ПоступлениеКартриджей.Attribute.Склад" id="db87566c-d6f4-44cb-914b-342b44f7771d"/>
+		</Metadata>
+		<Metadata name="Document.ПоступлениеКартриджей.Form.ФормаДокумента" id="a9e1ea7c-0de6-4488-b19a-ca68ca95b6c2" configVersion="9183153759e701458ecb90f953ecef3300000000"/>
+		<Metadata name="Document.ПоступлениеКартриджей.Form.ФормаДокумента.Form" id="a9e1ea7c-0de6-4488-b19a-ca68ca95b6c2.0" configVersion="5a5b6f16d0d4e74181e7223b27ee318000000000"/>
+		<Metadata name="Document.ПоступлениеКартриджей.ObjectModule" id="bf884705-a7bb-4b54-a618-313ccd883959.0" configVersion="9508bf5bbf20fa4ebdfb57b54d5013c800000000"/>
+		<Metadata name="Document.ПоступлениеПринтеров" id="9243ccc7-912a-43c2-8384-bbe1e114268a" configVersion="605b781b8572dd4781ce26d2665e471e00000000">
+			<Metadata name="Document.ПоступлениеПринтеров.TabularSection.Принтеры" id="0fb58c0b-904e-4762-b514-3eba961a9d61"/>
+			<Metadata name="Document.ПоступлениеПринтеров.Attribute.Количество" id="226c9995-6df7-4cc0-a8a2-3bf2b6bb8278"/>
+			<Metadata name="Document.ПоступлениеПринтеров.Attribute.Помещение" id="2f0b7d2b-c4b4-4ff7-a696-44f786517615"/>
+			<Metadata name="Document.ПоступлениеПринтеров.Attribute.Подразделение" id="3536c380-0247-4782-9096-1910982dc5e6"/>
+			<Metadata name="Document.ПоступлениеПринтеров.Attribute.ДатаВвода" id="4f9ad0de-dfcc-4391-bbc9-680641c5303d"/>
+			<Metadata name="Document.ПоступлениеПринтеров.Attribute.Модель" id="6ad618ea-fc21-4fb2-97fa-3267abe8b2e2"/>
+			<Metadata name="Document.ПоступлениеПринтеров.Attribute.Автор" id="6ae0a106-6af0-4fba-8ad4-aad071a45e1e"/>
+			<Metadata name="Document.ПоступлениеПринтеров.TabularSection.Принтеры.Attribute.ИнвентарныйНомер" id="af78bc88-792f-4ea0-b27f-17f12d31359d"/>
+			<Metadata name="Document.ПоступлениеПринтеров.Attribute.Комментарий" id="b86fe212-f6ef-4a32-bef8-29ff41640dbb"/>
+			<Metadata name="Document.ПоступлениеПринтеров.TabularSection.Принтеры.Attribute.Принтер" id="d18320c9-5e98-474e-93e0-6e74a61acff0"/>
+			<Metadata name="Document.ПоступлениеПринтеров.TabularSection.Принтеры.Attribute.СерийныйНомер" id="d6eddec2-f46d-4b31-8c20-af3edc7a6741"/>
+			<Metadata name="Document.ПоступлениеПринтеров.Attribute.Источник" id="e68daa7a-9ef5-49db-959a-d166f140c636"/>
+			<Metadata name="Document.ПоступлениеПринтеров.TabularSection.Принтеры.Attribute.Штрихкод" id="ea2ac67f-9aa1-4a58-a149-2b373553088c"/>
+			<Metadata name="Document.ПоступлениеПринтеров.Attribute.Ответственный" id="eb82c4b6-68da-40a1-8201-c2279b559878"/>
+		</Metadata>
+		<Metadata name="Document.ПоступлениеПринтеров.Form.ФормаДокумента" id="54c5f4ed-7154-41a3-ad11-67b911a5080c" configVersion="cad05eba59b914409c91579e8a02768900000000"/>
+		<Metadata name="Document.ПоступлениеПринтеров.Form.ФормаДокумента.Form" id="54c5f4ed-7154-41a3-ad11-67b911a5080c.0" configVersion="82d166bdf5e64b4491717f27c192012000000000"/>
+		<Metadata name="Document.ПоступлениеПринтеров.ObjectModule" id="9243ccc7-912a-43c2-8384-bbe1e114268a.0" configVersion="fd85b560b211bb499a1ca32f08ef6fe800000000"/>
+		<Metadata name="Document.СнятиеКартриджа" id="ff92198f-ab85-4a16-b989-a387c9cc121c" configVersion="e9e93c56c1e5fe4eafd45946e1898dfc00000000">
+			<Metadata name="Document.СнятиеКартриджа.Attribute.Слот" id="17523e05-c1c1-4666-84b1-710fc9aa1cf4"/>
+			<Metadata name="Document.СнятиеКартриджа.Attribute.Источник" id="1789f3fc-d567-4d49-9def-4426e1ee1429"/>
+			<Metadata name="Document.СнятиеКартриджа.Attribute.Автор" id="4196e350-b286-4514-8ab3-79ac38113eb4"/>
+			<Metadata name="Document.СнятиеКартриджа.Attribute.СтатусПослеСнятия" id="42cdbf4d-84dc-4ec4-92cf-55271d8eeb59"/>
+			<Metadata name="Document.СнятиеКартриджа.Attribute.Картридж" id="945eee79-74a6-4e73-90b1-19a8cc540d41"/>
+			<Metadata name="Document.СнятиеКартриджа.Attribute.Принтер" id="d42f2e0f-6cc2-43d8-9494-a9b6e9007f45"/>
+			<Metadata name="Document.СнятиеКартриджа.Attribute.Комментарий" id="d7d2d407-e08c-4db5-86e1-312f99b5dd34"/>
+		</Metadata>
+		<Metadata name="Document.СнятиеКартриджа.Form.ФормаДокумента" id="107e1a18-a114-469e-aca8-e420321ac86c" configVersion="c79e869b8283de418dcbb1cc0a3f01d600000000"/>
+		<Metadata name="Document.СнятиеКартриджа.Form.ФормаДокумента.Form" id="107e1a18-a114-469e-aca8-e420321ac86c.0" configVersion="ab09b1294389734495b76cf4e4a683c000000000"/>
+		<Metadata name="Document.СнятиеКартриджа.ObjectModule" id="ff92198f-ab85-4a16-b989-a387c9cc121c.0" configVersion="cb8410fc0b4fc14d9d057fd942c1b11f00000000"/>
+		<Metadata name="Document.СписаниеКартриджей" id="32a3a4a2-632b-4bae-be88-8c0115a9988c" configVersion="22f68b4cb1bb3245be08c5c503f6a77d00000000">
+			<Metadata name="Document.СписаниеКартриджей.Attribute.Комментарий" id="24d73a63-8f72-49fa-9338-c6ba26d03dd1"/>
+			<Metadata name="Document.СписаниеКартриджей.TabularSection.Картриджи" id="47748ad3-1739-4e3e-b5db-1239d5e2c363"/>
+			<Metadata name="Document.СписаниеКартриджей.TabularSection.Картриджи.Attribute.Картридж" id="7bf99915-0e8c-4640-93bd-b3a5766e57b5"/>
+			<Metadata name="Document.СписаниеКартриджей.Attribute.Источник" id="a6570505-32be-4921-80c9-67b1ac99438e"/>
+			<Metadata name="Document.СписаниеКартриджей.TabularSection.Картриджи.Attribute.ПрежнийСтатус" id="c0a6d2e1-4b77-4f0a-9d31-8e5b2c7a1f44"/>
+			<Metadata name="Document.СписаниеКартриджей.Attribute.Причина" id="da68cc13-2ac2-48fd-bb9e-050ae0b29554"/>
+			<Metadata name="Document.СписаниеКартриджей.Attribute.Автор" id="e6e52c61-0374-4e2c-88e7-7f932f150ccd"/>
+		</Metadata>
+		<Metadata name="Document.СписаниеКартриджей.Form.ФормаДокумента" id="5132f5ec-a3b6-4630-8785-73041f449009" configVersion="5ea509885b93284e9c6bdab45a40f56a00000000"/>
+		<Metadata name="Document.СписаниеКартриджей.Form.ФормаДокумента.Form" id="5132f5ec-a3b6-4630-8785-73041f449009.0" configVersion="bf53ddacdeee3543b22714f21f403d5800000000"/>
+		<Metadata name="Document.СписаниеКартриджей.ObjectModule" id="32a3a4a2-632b-4bae-be88-8c0115a9988c.0" configVersion="c11b33385c9b3446bda5be40cda02e8300000000"/>
+		<Metadata name="Document.УстановкаКартриджа" id="f4045181-fa5e-4131-8606-f08a9e072aef" configVersion="213040787f1eb24cbc7de697f7f55e3f00000000">
+			<Metadata name="Document.УстановкаКартриджа.Attribute.Принтер" id="0c783866-180d-4d31-85c8-ef2ad63a4277"/>
+			<Metadata name="Document.УстановкаКартриджа.Attribute.Картридж" id="35b812a9-3ed4-422f-904a-212dc6b17ef3"/>
+			<Metadata name="Document.УстановкаКартриджа.Attribute.Комментарий" id="418623be-9a54-4243-99bb-bae101846552"/>
+			<Metadata name="Document.УстановкаКартриджа.Attribute.Слот" id="512392b0-adb1-44b9-b217-6c8cb8bb8330"/>
+			<Metadata name="Document.УстановкаКартриджа.Attribute.Источник" id="76e4cb7b-79b8-4502-b3d9-fcc6142b664e"/>
+			<Metadata name="Document.УстановкаКартриджа.Attribute.Автор" id="90b2e5b9-71fe-4fc6-aaa3-efac6dba4fab"/>
+		</Metadata>
+		<Metadata name="Document.УстановкаКартриджа.Form.ФормаДокумента" id="29369ea2-e9aa-48f2-932f-52d18563ff1a" configVersion="d906589d6b58964ebe064a3e87242b3b00000000"/>
+		<Metadata name="Document.УстановкаКартриджа.Form.ФормаДокумента.Form" id="29369ea2-e9aa-48f2-932f-52d18563ff1a.0" configVersion="c0eb6decea85804b9387b5603356816300000000"/>
+		<Metadata name="Document.УстановкаКартриджа.ObjectModule" id="f4045181-fa5e-4131-8606-f08a9e072aef.0" configVersion="9df9c694009d4e418b5f87a73c5e311100000000"/>
+		<Metadata name="Enum.ИсточникиДокументов" id="6284f9e5-5db8-4989-b771-7103f73efc73" configVersion="4d2e8e1d53d301449809af1d9fb7791800000000">
+			<Metadata name="Enum.ИсточникиДокументов.EnumValue.РабочееМесто" id="c2445fc0-a61e-4b15-95d9-3b2048c616f7"/>
+			<Metadata name="Enum.ИсточникиДокументов.EnumValue.МобильноеПриложение" id="f8a5838e-ab8c-4d88-bbf3-2de86fb1691e"/>
+		</Metadata>
+		<Metadata name="Enum.РезультатыОбслуживания" id="b76b7222-a816-4029-887c-995a4f26d35c" configVersion="d7342527bcd5b8449912fac4741664c400000000">
+			<Metadata name="Enum.РезультатыОбслуживания.EnumValue.Списан" id="160475d1-d584-4b9a-8fdf-1d79ff224bf0"/>
+			<Metadata name="Enum.РезультатыОбслуживания.EnumValue.Готов" id="f5ac7147-1453-4a4a-ac06-b089c8955891"/>
+		</Metadata>
+		<Metadata name="Enum.СтатусыКартриджей" id="99b69fa7-3d4b-4222-8209-4096da7e48b8" configVersion="e08badb0461a524cad23c2b55932d08a00000000">
+			<Metadata name="Enum.СтатусыКартриджей.EnumValue.Брак" id="001c699a-01dc-4e60-8e69-5e3e7b17aa3a"/>
+			<Metadata name="Enum.СтатусыКартриджей.EnumValue.Списан" id="42d75cd3-e67b-471c-a9ce-ba6e93a29fa1"/>
+			<Metadata name="Enum.СтатусыКартриджей.EnumValue.НаСкладе" id="56bc5e65-81c3-4cb7-9724-081f2fd7b095"/>
+			<Metadata name="Enum.СтатусыКартриджей.EnumValue.УПодрядчика" id="93c3ef42-272a-475a-be04-9be65ba069f4"/>
+			<Metadata name="Enum.СтатусыКартриджей.EnumValue.Установлен" id="b1201fc9-53d7-47cd-91f4-c8faf9410aef"/>
+			<Metadata name="Enum.СтатусыКартриджей.EnumValue.Пустой" id="ff59e57a-7cf0-4bbf-bad4-25802b213ad0"/>
+		</Metadata>
+		<Metadata name="InformationRegister.ИсторияОбслуживанияКартриджей" id="cf363d8f-f163-438b-8d5b-00f3c2d182f6" configVersion="005e8b750c027940a364b75952bdabef00000000">
+			<Metadata name="InformationRegister.ИсторияОбслуживанияКартриджей.Resource.Результат" id="721e79e3-a427-45c5-9e46-a4a2a6b9d6c0"/>
+			<Metadata name="InformationRegister.ИсторияОбслуживанияКартриджей.Dimension.Картридж" id="c4225d8d-e6b0-4dfe-ae7f-ce1344a01f3d"/>
+			<Metadata name="InformationRegister.ИсторияОбслуживанияКартриджей.Resource.Подрядчик" id="f3eb1c17-df1a-4400-a73b-72346964d048"/>
+		</Metadata>
+		<Metadata name="InformationRegister.СостояниеКартриджей" id="6583e973-ffde-4200-9aa6-66f83cd4a8ed" configVersion="aa53aaa572775c47a0c4cdd49cb2251b00000000">
+			<Metadata name="InformationRegister.СостояниеКартриджей.Resource.Статус" id="626ca7f7-242f-4fc2-8020-5d78139b1e04"/>
+			<Metadata name="InformationRegister.СостояниеКартриджей.Resource.Местонахождение" id="9abf1755-572b-4217-a561-e97d99b2687e"/>
+			<Metadata name="InformationRegister.СостояниеКартриджей.Dimension.Картридж" id="bf590291-cdc2-4179-b8f3-735031d09d57"/>
+		</Metadata>
+		<Metadata name="InformationRegister.СчетчикиКодов" id="2b7006bb-2951-4234-9bc8-df2cde5492c4" configVersion="142a8b2565d79246b7a45b0b4e2c13b800000000">
+			<Metadata name="InformationRegister.СчетчикиКодов.Dimension.Префикс" id="0b5b9396-005d-4521-9cc3-7b4e9bd809d2"/>
+			<Metadata name="InformationRegister.СчетчикиКодов.Resource.ПоследнийНомер" id="8cb91495-cb64-41c8-a446-58288ee51189"/>
+		</Metadata>
+		<Metadata name="InformationRegister.УстановленныеКартриджи" id="55dff7d1-63aa-4923-9a2c-6c206da00f61" configVersion="76cd2fe941ba64499f04115d223f9d3300000000">
+			<Metadata name="InformationRegister.УстановленныеКартриджи.Dimension.Слот" id="58825b5d-c7d9-4c86-985a-a4d6d2727cfd"/>
+			<Metadata name="InformationRegister.УстановленныеКартриджи.Resource.Картридж" id="590725aa-7a38-496e-a208-1b2af6e124f2"/>
+			<Metadata name="InformationRegister.УстановленныеКартриджи.Resource.ДатаСнятия" id="608a7d7f-7e38-4a33-9c14-aaf59416e628"/>
+			<Metadata name="InformationRegister.УстановленныеКартриджи.Dimension.ДатаУстановки" id="9079c7ae-b51d-4383-b60d-f08d51c1d369"/>
+			<Metadata name="InformationRegister.УстановленныеКартриджи.Dimension.Принтер" id="ff96fa10-3395-4dee-9756-0c3a9f3c7e6f"/>
+		</Metadata>
+		<Metadata name="Language.Русский" id="9da5a497-c667-4282-b495-d8cc5bebe234" configVersion="045532a889184f468a94f3569f76e2e100000000"/>
+		<Metadata name="Report.ЖурналЗаправок" id="d2d2aa94-8591-4d97-b30f-488377ec6585" configVersion="b32692a6a96f034a9e9acc286dd2893700000000"/>
+		<Metadata name="Report.ЖурналЗаправок.ObjectModule" id="d2d2aa94-8591-4d97-b30f-488377ec6585.0" configVersion="f050e95730810b409e293da44bdfce6000000000"/>
+		<Metadata name="Report.ЖурналЗаправок.Template.ОсновнаяСхемаКомпоновкиДанных" id="b8844894-4ead-475e-a81c-6992d499da96" configVersion="96ff504327d25243b15021dc32cbea2600000000"/>
+		<Metadata name="Report.ЖурналЗаправок.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="b8844894-4ead-475e-a81c-6992d499da96.0" configVersion="9c0ba23610027245bede555cbf7b0a7800000000"/>
+		<Metadata name="Report.ЗаменыПоПринтерам" id="df6c307a-5c5e-466a-ae41-05546512edc6" configVersion="8be6d9be16aa444ea604b239b5787e1b00000000"/>
+		<Metadata name="Report.ЗаменыПоПринтерам.ObjectModule" id="df6c307a-5c5e-466a-ae41-05546512edc6.0" configVersion="ccaff7bf111a304d9d38b1f9ecf47d2c00000000"/>
+		<Metadata name="Report.ЗаменыПоПринтерам.Template.ОсновнаяСхемаКомпоновкиДанных" id="0b23f15a-750b-453e-8df2-30e1484ccfa4" configVersion="9f92dbd8458074458f43ee94e611aab300000000"/>
+		<Metadata name="Report.ЗаменыПоПринтерам.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="0b23f15a-750b-453e-8df2-30e1484ccfa4.0" configVersion="7f0de230d6974947bdf1bf009e288b0500000000"/>
+		<Metadata name="Report.ИсторияПоКоду" id="35cde905-5591-465a-b7d7-42e2c5c45a45" configVersion="2eebc1d6ebec8544aa526f8d810cdeeb00000000"/>
+		<Metadata name="Report.ИсторияПоКоду.Form.ФормаОтчета" id="7c1a9e44-2b6f-4d18-9a70-5e8c3f1b6d20" configVersion="e61b8d143c842e46848278bc1a8c42e100000000"/>
+		<Metadata name="Report.ИсторияПоКоду.Form.ФормаОтчета.Form" id="7c1a9e44-2b6f-4d18-9a70-5e8c3f1b6d20.0" configVersion="c4b3542ae20e474a80ce50b1a023426400000000"/>
+		<Metadata name="Report.ИсторияПоКоду.ObjectModule" id="35cde905-5591-465a-b7d7-42e2c5c45a45.0" configVersion="4469a2ecc044144184a075d8d180df5c00000000"/>
+		<Metadata name="Report.ИсторияПоКоду.Template.ОсновнаяСхемаКомпоновкиДанных" id="8b45db67-3ed5-478f-8ce8-aad295a70589" configVersion="871ae208622ea94d81e021a65ce1276a00000000"/>
+		<Metadata name="Report.ИсторияПоКоду.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="8b45db67-3ed5-478f-8ce8-aad295a70589.0" configVersion="3976c47898c4a44ba6b56a8ea62d5c9d00000000"/>
+		<Metadata name="Report.КартриджиУПодрядчика" id="1e04fd7e-77d7-41a3-b253-cd1c1fa86ae1" configVersion="ee2a23027ef85f47a61501c8892fde5200000000"/>
+		<Metadata name="Report.КартриджиУПодрядчика.ObjectModule" id="1e04fd7e-77d7-41a3-b253-cd1c1fa86ae1.0" configVersion="9de4f291ef12ce448cae6cd0860ef83e00000000"/>
+		<Metadata name="Report.КартриджиУПодрядчика.Template.ОсновнаяСхемаКомпоновкиДанных" id="217998a0-16cd-4717-ba4f-d5ebd140b6c7" configVersion="c3baa10a79a82f4fb1d59a6bffaa7d7000000000"/>
+		<Metadata name="Report.КартриджиУПодрядчика.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="217998a0-16cd-4717-ba4f-d5ebd140b6c7.0" configVersion="74cb4dc11355754293250a0358805cf500000000"/>
+		<Metadata name="Report.ОстаткиИПотребность" id="b89f9a3b-d1f2-4fe8-a023-2ec64ef09159" configVersion="d58b0beee0f0b440bb7e12e254ea356600000000"/>
+		<Metadata name="Report.ОстаткиИПотребность.ObjectModule" id="b89f9a3b-d1f2-4fe8-a023-2ec64ef09159.0" configVersion="697c10b8acc36e46a9c558daeb91121b00000000"/>
+		<Metadata name="Report.ОстаткиИПотребность.Template.ОсновнаяСхемаКомпоновкиДанных" id="f6519b08-ee00-43c7-840e-6439d9de0178" configVersion="8e863105e77f404599874ef02035310200000000"/>
+		<Metadata name="Report.ОстаткиИПотребность.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="f6519b08-ee00-43c7-840e-6439d9de0178.0" configVersion="2d36d6ccef9c8f46bb2cd8c8405dddf900000000"/>
+		<Metadata name="Report.РасходКартриджей" id="e7c3570b-dec6-46ab-b7c0-4ff74b165502" configVersion="930bd69dc7f40c47977ccdb41e438e5700000000"/>
+		<Metadata name="Report.РасходКартриджей.ObjectModule" id="e7c3570b-dec6-46ab-b7c0-4ff74b165502.0" configVersion="4314941d71809547b254f8a869ec0b0e00000000"/>
+		<Metadata name="Report.РасходКартриджей.Template.ОсновнаяСхемаКомпоновкиДанных" id="b46caf10-924d-44a1-b1b1-be6df4480930" configVersion="c14888e666c45742924d7e22e590813200000000"/>
+		<Metadata name="Report.РасходКартриджей.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="b46caf10-924d-44a1-b1b1-be6df4480930.0" configVersion="32958c743b58fe4dafdd1a8d8653e12e00000000"/>
+		<Metadata name="Report.РеестрПринтеров" id="5f29c442-fd9c-4469-aa49-2d194dbdd452" configVersion="6af7ba5f5fe5c54e9509353cbd83550c00000000"/>
+		<Metadata name="Report.РеестрПринтеров.Template.ОсновнаяСхемаКомпоновкиДанных" id="c70a67d9-20aa-44bc-9b85-b9556c969ebf" configVersion="48454d74289a724c9d4d435cba8e3a5b00000000"/>
+		<Metadata name="Report.РеестрПринтеров.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="c70a67d9-20aa-44bc-9b85-b9556c969ebf.0" configVersion="f360d6336265ac40974efa110bb21efe00000000"/>
+		<Metadata name="Role.Администратор" id="7cbae8ec-ef55-4ac4-8194-2309cf137c60" configVersion="86fe66939d94b4419111fe218df1485b00000000"/>
+		<Metadata name="Role.Администратор.Rights" id="7cbae8ec-ef55-4ac4-8194-2309cf137c60.0" configVersion="59bacc69576c664f9b283da415058ca900000000"/>
+		<Metadata name="Role.ИТСпециалист" id="90b1120f-129d-4502-9203-32cf941eb672" configVersion="1c3c203b5d31f949b89a0f93a73035f600000000"/>
+		<Metadata name="Role.ИТСпециалист.Rights" id="90b1120f-129d-4502-9203-32cf941eb672.0" configVersion="949a8bca87efbf44b09785d7c096f42b00000000"/>
+		<Metadata name="Role.Просмотр" id="fb2a9ad2-9124-42d9-a60a-1939569eae7b" configVersion="1a49da31cfb90e4b91f6281f0755350d00000000"/>
+		<Metadata name="Role.Просмотр.Rights" id="fb2a9ad2-9124-42d9-a60a-1939569eae7b.0" configVersion="2b70f65fe424d945baa5dd3cbc84a9ce00000000"/>
+		<Metadata name="Subsystem.Документы" id="f24092d5-7af1-4049-ba70-3ed184bcc553" configVersion="c7e6aaf023cafd4a88c98af38d7b092100000000"/>
+		<Metadata name="Subsystem.МобильныйКонтур" id="fbcff9e1-47a3-4f42-8d89-bff50e574428" configVersion="12e1ba618e551e44b496e7f2906bfefc00000000"/>
+		<Metadata name="Subsystem.Настройки" id="6f3702a4-75c6-42f6-ab9a-53b5dd843c30" configVersion="d00592ad567d52449cc1d68831dc652c00000000"/>
+		<Metadata name="Subsystem.Обработки" id="61fd7f3c-f522-4e1f-af8e-54c6c6d5ba7b" configVersion="e0a3eaa639cbb74893c35673df19332800000000"/>
+		<Metadata name="Subsystem.Отчеты" id="89c4b30a-5806-4c97-bbeb-5230cc2c7a44" configVersion="ece45275c4e21946b42fcaf02d2c8c5700000000"/>
+		<Metadata name="Subsystem.РегистрыСведений" id="e6bfba67-86f2-4c38-bd73-9a66081c3582" configVersion="41c8a75666ec534494c8ef81e82ffc1800000000"/>
+		<Metadata name="Subsystem.Справочники" id="ccaa9f9a-f147-4fc9-bc55-3ade2daebe3b" configVersion="233b58d5e86a0a4b947c8e325b07b07400000000"/>
 	</ConfigVersions>
 </ConfigDumpInfo>

@@ -2,8 +2,8 @@
 <Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
-		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
 		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
 	</Events>
 	<ChildItems>
 		<InputField name="Штрихкод" id="1">
@@ -18,10 +18,10 @@
 			<Type>UsualButton</Type>
 			<CommandName>Form.Command.Сканировать</CommandName>
 			<Title>
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Сканировать камерой</v8:content>
-			</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сканировать камерой</v8:content>
+				</v8:item>
 			</Title>
 			<ExtendedTooltip name="КнопкаСканироватьExtendedTooltip" id="5"/>
 		</Button>
@@ -34,10 +34,10 @@
 			<Type>UsualButton</Type>
 			<CommandName>Form.Command.Подтвердить</CommandName>
 			<Title>
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Принять</v8:content>
-			</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Принять</v8:content>
+				</v8:item>
 			</Title>
 			<ExtendedTooltip name="КнопкаПодтвердитьExtendedTooltip" id="10"/>
 		</Button>
@@ -45,10 +45,32 @@
 			<DataPath>Картриджи</DataPath>
 			<RowFilter xsi:nil="true"/>
 			<ContextMenu name="КартриджиКонтекстноеМеню" id="12"/>
+			<AutoCommandBar name="КартриджиКоманднаяПанель" id="14"/>
 			<ExtendedTooltip name="КартриджиExtendedTooltip" id="13"/>
-			<AutoCommandBar name="КартриджиКоманднаяПанель" id="14">
-				<ExtendedTooltip name="КартриджиКоманднаяПанельExtendedTooltip" id="15"/>
-			</AutoCommandBar>
+			<SearchStringAddition name="КартриджиСтрокаПоиска" id="43">
+				<AdditionSource>
+					<Item>Картриджи</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="КартриджиСтрокаПоискаКонтекстноеМеню" id="44"/>
+				<ExtendedTooltip name="КартриджиСтрокаПоискаРасширеннаяПодсказка" id="45"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="КартриджиСостояниеПросмотра" id="46">
+				<AdditionSource>
+					<Item>Картриджи</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="КартриджиСостояниеПросмотраКонтекстноеМеню" id="47"/>
+				<ExtendedTooltip name="КартриджиСостояниеПросмотраРасширеннаяПодсказка" id="48"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="КартриджиУправлениеПоиском" id="49">
+				<AdditionSource>
+					<Item>Картриджи</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="КартриджиУправлениеПоискомКонтекстноеМеню" id="50"/>
+				<ExtendedTooltip name="КартриджиУправлениеПоискомРасширеннаяПодсказка" id="51"/>
+			</SearchControlAddition>
 			<ChildItems>
 				<InputField name="КартриджиШтрихкод" id="16">
 					<DataPath>Картриджи.Штрихкод</DataPath>
@@ -82,10 +104,10 @@
 		</Attribute>
 		<Attribute name="Штрихкод" id="2">
 			<Title>
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Штрихкод</v8:content>
-			</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Штрихкод</v8:content>
+				</v8:item>
 			</Title>
 			<Type>
 				<v8:Type>xs:string</v8:Type>
@@ -97,10 +119,10 @@
 		</Attribute>
 		<Attribute name="Сообщение" id="3">
 			<Title>
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Сообщение</v8:content>
-			</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сообщение</v8:content>
+				</v8:item>
 			</Title>
 			<Type>
 				<v8:Type>xs:string</v8:Type>
@@ -112,10 +134,10 @@
 		</Attribute>
 		<Attribute name="Подрядчик" id="4">
 			<Title>
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Подрядчик</v8:content>
-			</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подрядчик</v8:content>
+				</v8:item>
 			</Title>
 			<Type>
 				<v8:Type>cfg:CatalogRef.Подрядчики</v8:Type>
@@ -123,10 +145,10 @@
 		</Attribute>
 		<Attribute name="Картриджи" id="5">
 			<Title>
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Картриджи</v8:content>
-			</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Картриджи</v8:content>
+				</v8:item>
 			</Title>
 			<Type>
 				<v8:Type>v8:ValueTable</v8:Type>
@@ -134,10 +156,10 @@
 			<Columns>
 				<Column name="Штрихкод" id="1">
 					<Title>
-					<v8:item>
-						<v8:lang>ru</v8:lang>
-						<v8:content>Штрихкод</v8:content>
-					</v8:item>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Штрихкод</v8:content>
+						</v8:item>
 					</Title>
 					<Type>
 						<v8:Type>xs:string</v8:Type>
@@ -149,10 +171,10 @@
 				</Column>
 				<Column name="Картридж" id="2">
 					<Title>
-					<v8:item>
-						<v8:lang>ru</v8:lang>
-						<v8:content>Картридж</v8:content>
-					</v8:item>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Картридж</v8:content>
+						</v8:item>
 					</Title>
 					<Type>
 						<v8:Type>cfg:CatalogRef.Картриджи</v8:Type>
@@ -160,10 +182,10 @@
 				</Column>
 				<Column name="Результат" id="3">
 					<Title>
-					<v8:item>
-						<v8:lang>ru</v8:lang>
-						<v8:content>Результат</v8:content>
-					</v8:item>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Результат</v8:content>
+						</v8:item>
 					</Title>
 					<Type>
 						<v8:Type>cfg:EnumRef.РезультатыОбслуживания</v8:Type>
@@ -175,19 +197,19 @@
 	<Commands>
 		<Command name="Сканировать" id="1">
 			<Title>
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Сканировать камерой</v8:content>
-			</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сканировать камерой</v8:content>
+				</v8:item>
 			</Title>
 			<Action>Сканировать</Action>
 		</Command>
 		<Command name="Подтвердить" id="2">
 			<Title>
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Принять</v8:content>
-			</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Принять</v8:content>
+				</v8:item>
 			</Title>
 			<Action>Подтвердить</Action>
 		</Command>

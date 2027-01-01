@@ -75,12 +75,7 @@
 			<DefaultDataHistoryVersionDataForm/>
 			<DefaultDataHistoryVersionDifferencesForm/>
 			<DefaultCollaborationSystemUsersChoiceForm/>
-			<RequiredMobileApplicationPermissions>
-				<app:permission>
-					<app:permission>Multimedia</app:permission>
-					<app:use>true</app:use>
-				</app:permission>
-			</RequiredMobileApplicationPermissions>
+			<RequiredMobileApplicationPermissions/>
 			<UsedMobileApplicationFunctionalities>
 				<app:functionality>
 					<app:functionality>Biometrics</app:functionality>

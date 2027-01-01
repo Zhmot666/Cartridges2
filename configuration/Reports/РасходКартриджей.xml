@@ -27,7 +27,6 @@
 			<DefaultSettingsForm/>
 			<AuxiliarySettingsForm/>
 			<DefaultVariantForm/>
-			<AuxiliaryVariantForm/>
 			<VariantsStorage/>
 			<SettingsStorage/>
 			<IncludeHelpInContents>false</IncludeHelpInContents>
