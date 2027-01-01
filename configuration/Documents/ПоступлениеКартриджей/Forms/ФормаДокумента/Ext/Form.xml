@@ -9,6 +9,17 @@
 		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
 	</Events>
 	<ChildItems>
+		<Button name="КнопкаПечатьЭтикеток" id="40">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.ПечатьЭтикеток</CommandName>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Печать этикеток</v8:content>
+				</v8:item>
+			</Title>
+			<ExtendedTooltip name="КнопкаПечатьЭтикетокExtendedTooltip" id="41"/>
+		</Button>
 		<InputField name="Склад" id="4">
 			<DataPath>Объект.Склад</DataPath>
 			<ContextMenu name="СкладКонтекстноеМеню" id="5"/>
@@ -70,19 +81,13 @@
 					<ContextMenu name="КартриджиКоличествоКонтекстноеМеню" id="38"/>
 					<ExtendedTooltip name="КартриджиКоличествоExtendedTooltip" id="39"/>
 				</InputField>
+				<InputField name="КартриджиПроизводитель" id="42">
+					<DataPath>Объект.Картриджи.Производитель</DataPath>
+					<ContextMenu name="КартриджиПроизводительКонтекстноеМеню" id="43"/>
+					<ExtendedTooltip name="КартриджиПроизводительExtendedTooltip" id="44"/>
+				</InputField>
 			</ChildItems>
 		</Table>
-		<Button name="КнопкаПечатьЭтикеток" id="40">
-			<Type>UsualButton</Type>
-			<CommandName>Form.Command.ПечатьЭтикеток</CommandName>
-			<Title>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Печать этикеток</v8:content>
-				</v8:item>
-			</Title>
-			<ExtendedTooltip name="КнопкаПечатьЭтикетокExtendedTooltip" id="41"/>
-		</Button>
 		<Table name="СозданныеКартриджи" id="16">
 			<DataPath>Объект.СозданныеКартриджи</DataPath>
 			<RowFilter xsi:nil="true"/>
