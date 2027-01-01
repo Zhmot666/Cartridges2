@@ -24,6 +24,7 @@
 		</Metadata>
 		<Metadata name="Catalog.МоделиПринтеров.ObjectModule" id="b43863a4-917b-4782-b43a-af507f7f0089.0" configVersion="5cd7bf599ea8754f8a0744c5f8c3e1d400000000"/>
 		<Metadata name="Catalog.Подразделения" id="b1230fbb-8a96-43ba-8c54-1413823cc252" configVersion="d5e0030aa0c8a946a03e6f28edd9e3f400000000"/>
+		<Metadata name="Catalog.Производители" id="ba91feb5-a60a-4569-8321-650810fb3cf1" configVersion="0000000000000000000000000000000000000000"/>
 		<Metadata name="Catalog.Подрядчики" id="f73ff021-9624-4634-85fd-172a2c8dd71c" configVersion="770c1bfa6ab03e42bd671f03dbb12caf00000000">
 			<Metadata name="Catalog.Подрядчики.Attribute.Контакты" id="f36c4c8d-e285-4fb9-9b89-058921e56830"/>
 		</Metadata>
