@@ -21,6 +21,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.МоделиПринтеров</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Подразделения</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Подрядчики</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Производители</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Помещения</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Принтеры</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Склады</xr:Item>
