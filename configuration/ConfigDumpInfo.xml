@@ -188,19 +188,17 @@
 		<Metadata name="Document.ПоступлениеКартриджей.Form.ФормаДокумента.Form" id="a9e1ea7c-0de6-4488-b19a-ca68ca95b6c2.0" configVersion="5a5b6f16d0d4e74181e7223b27ee318000000000"/>
 		<Metadata name="Document.ПоступлениеКартриджей.ObjectModule" id="bf884705-a7bb-4b54-a618-313ccd883959.0" configVersion="9508bf5bbf20fa4ebdfb57b54d5013c800000000"/>
 		<Metadata name="Document.ПоступлениеПринтеров" id="9243ccc7-912a-43c2-8384-bbe1e114268a" configVersion="605b781b8572dd4781ce26d2665e471e00000000">
-			<Metadata name="Document.ПоступлениеПринтеров.TabularSection.Принтеры" id="0fb58c0b-904e-4762-b514-3eba961a9d61"/>
-			<Metadata name="Document.ПоступлениеПринтеров.Attribute.Количество" id="226c9995-6df7-4cc0-a8a2-3bf2b6bb8278"/>
 			<Metadata name="Document.ПоступлениеПринтеров.Attribute.Помещение" id="2f0b7d2b-c4b4-4ff7-a696-44f786517615"/>
 			<Metadata name="Document.ПоступлениеПринтеров.Attribute.Подразделение" id="3536c380-0247-4782-9096-1910982dc5e6"/>
 			<Metadata name="Document.ПоступлениеПринтеров.Attribute.ДатаВвода" id="4f9ad0de-dfcc-4391-bbc9-680641c5303d"/>
 			<Metadata name="Document.ПоступлениеПринтеров.Attribute.Модель" id="6ad618ea-fc21-4fb2-97fa-3267abe8b2e2"/>
 			<Metadata name="Document.ПоступлениеПринтеров.Attribute.Автор" id="6ae0a106-6af0-4fba-8ad4-aad071a45e1e"/>
-			<Metadata name="Document.ПоступлениеПринтеров.TabularSection.Принтеры.Attribute.ИнвентарныйНомер" id="af78bc88-792f-4ea0-b27f-17f12d31359d"/>
+			<Metadata name="Document.ПоступлениеПринтеров.Attribute.ИнвентарныйНомер" id="a1c0e8d1-4b2a-4f11-9c01-000000000102"/>
 			<Metadata name="Document.ПоступлениеПринтеров.Attribute.Комментарий" id="b86fe212-f6ef-4a32-bef8-29ff41640dbb"/>
-			<Metadata name="Document.ПоступлениеПринтеров.TabularSection.Принтеры.Attribute.Принтер" id="d18320c9-5e98-474e-93e0-6e74a61acff0"/>
-			<Metadata name="Document.ПоступлениеПринтеров.TabularSection.Принтеры.Attribute.СерийныйНомер" id="d6eddec2-f46d-4b31-8c20-af3edc7a6741"/>
+			<Metadata name="Document.ПоступлениеПринтеров.Attribute.Принтер" id="a1c0e8d1-4b2a-4f11-9c01-000000000103"/>
+			<Metadata name="Document.ПоступлениеПринтеров.Attribute.СерийныйНомер" id="a1c0e8d1-4b2a-4f11-9c01-000000000101"/>
 			<Metadata name="Document.ПоступлениеПринтеров.Attribute.Источник" id="e68daa7a-9ef5-49db-959a-d166f140c636"/>
-			<Metadata name="Document.ПоступлениеПринтеров.TabularSection.Принтеры.Attribute.Штрихкод" id="ea2ac67f-9aa1-4a58-a149-2b373553088c"/>
+			<Metadata name="Document.ПоступлениеПринтеров.Attribute.Штрихкод" id="a1c0e8d1-4b2a-4f11-9c01-000000000104"/>
 			<Metadata name="Document.ПоступлениеПринтеров.Attribute.Ответственный" id="eb82c4b6-68da-40a1-8201-c2279b559878"/>
 		</Metadata>
 		<Metadata name="Document.ПоступлениеПринтеров.Form.ФормаДокумента" id="54c5f4ed-7154-41a3-ad11-67b911a5080c" configVersion="cad05eba59b914409c91579e8a02768900000000"/>
