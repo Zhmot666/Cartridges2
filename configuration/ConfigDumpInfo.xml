@@ -167,10 +167,14 @@
 		<Metadata name="Document.ПередачаНаЗаправку.Form.ФормаДокумента.Form" id="e6cbca7d-08e8-47ab-9bc1-38a33b0812f2.0" configVersion="8f0ad0d8a813e7408023507603263dc300000000"/>
 		<Metadata name="Document.ПередачаНаЗаправку.ObjectModule" id="c16edaa5-2731-4da0-9942-4bf487e42fca.0" configVersion="df69bf252a57be4aa5e2812c17c4947800000000"/>
 		<Metadata name="Document.ПоступлениеКартриджей" id="bf884705-a7bb-4b54-a618-313ccd883959" configVersion="b9a1a9734593bd45bc7800acb80a182300000000">
+			<Metadata name="Document.ПоступлениеКартриджей.TabularSection.Картриджи.Attribute.Количество" id="2e8a4c71-6d09-4b35-9f12-0c7a5e8d1b63"/>
 			<Metadata name="Document.ПоступлениеКартриджей.TabularSection.СозданныеКартриджи.Attribute.Картридж" id="5a1b267d-2bc8-4797-86ea-7c82078a1b0b"/>
+			<Metadata name="Document.ПоступлениеКартриджей.TabularSection.СозданныеКартриджи.Attribute.Модель" id="5c1f8a03-9d27-4e64-b0a8-3f6d2c9e1b75"/>
 			<Metadata name="Document.ПоступлениеКартриджей.Attribute.Автор" id="62038d49-7b0d-4138-b975-c5247c211db5"/>
+			<Metadata name="Document.ПоступлениеКартриджей.TabularSection.Картриджи" id="7e4c1a90-2b58-4d6f-9c31-8a5e0f17b2d4"/>
 			<Metadata name="Document.ПоступлениеКартриджей.TabularSection.СозданныеКартриджи" id="93bd4ee3-2630-408f-8b74-923251a4eaca"/>
 			<Metadata name="Document.ПоступлениеКартриджей.Attribute.Комментарий" id="949c4667-d393-423e-8bfd-2609aebe59a5"/>
+			<Metadata name="Document.ПоступлениеКартриджей.TabularSection.Картриджи.Attribute.Модель" id="9b3d6f20-1e84-4c57-8a09-7d2f5c1e0b46"/>
 			<Metadata name="Document.ПоступлениеКартриджей.Attribute.Источник" id="9a334764-aa8c-4e8f-b78d-240e64698c0e"/>
 			<Metadata name="Document.ПоступлениеКартриджей.Attribute.Модель" id="cd048109-8481-46d9-99a7-88448d9345d7"/>
 			<Metadata name="Document.ПоступлениеКартриджей.Attribute.Количество" id="d5fddbb2-1d9b-4b37-ad2d-b0dbd092acce"/>
