@@ -38,6 +38,49 @@
 			<ContextMenu name="КомментарийКонтекстноеМеню" id="14"/>
 			<ExtendedTooltip name="КомментарийExtendedTooltip" id="15"/>
 		</InputField>
+		<Table name="Картриджи" id="30">
+			<DataPath>Объект.Картриджи</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="КартриджиКонтекстноеМеню" id="31"/>
+			<AutoCommandBar name="КартриджиКоманднаяПанель" id="33"/>
+			<ExtendedTooltip name="КартриджиExtendedTooltip" id="32"/>
+			<SearchStringAddition name="КартриджиСтрокаПоиска" id="915">
+				<AdditionSource>
+					<Item>Картриджи</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="КартриджиСтрокаПоискаКонтекстноеМеню" id="916"/>
+				<ExtendedTooltip name="КартриджиСтрокаПоискаРасширеннаяПодсказка" id="917"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="КартриджиСостояниеПросмотра" id="918">
+				<AdditionSource>
+					<Item>Картриджи</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="КартриджиСостояниеПросмотраКонтекстноеМеню" id="919"/>
+				<ExtendedTooltip name="КартриджиСостояниеПросмотраРасширеннаяПодсказка" id="920"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="КартриджиУправлениеПоиском" id="921">
+				<AdditionSource>
+					<Item>Картриджи</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="КартриджиУправлениеПоискомКонтекстноеМеню" id="922"/>
+				<ExtendedTooltip name="КартриджиУправлениеПоискомРасширеннаяПодсказка" id="923"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<InputField name="КартриджиМодель" id="34">
+					<DataPath>Объект.Картриджи.Модель</DataPath>
+					<ContextMenu name="КартриджиМодельКонтекстноеМеню" id="35"/>
+					<ExtendedTooltip name="КартриджиМодельExtendedTooltip" id="36"/>
+				</InputField>
+				<InputField name="КартриджиКоличество" id="37">
+					<DataPath>Объект.Картриджи.Количество</DataPath>
+					<ContextMenu name="КартриджиКоличествоКонтекстноеМеню" id="38"/>
+					<ExtendedTooltip name="КартриджиКоличествоExtendedTooltip" id="39"/>
+				</InputField>
+			</ChildItems>
+		</Table>
 		<Table name="СозданныеКартриджи" id="16">
 			<DataPath>Объект.СозданныеКартриджи</DataPath>
 			<RowFilter xsi:nil="true"/>
@@ -76,6 +119,12 @@
 					<DataPath>Объект.СозданныеКартриджи.Картридж</DataPath>
 					<ContextMenu name="СозданныеКартриджиКартриджКонтекстноеМеню" id="22"/>
 					<ExtendedTooltip name="СозданныеКартриджиКартриджExtendedTooltip" id="23"/>
+				</InputField>
+				<InputField name="СозданныеКартриджиМодель" id="27">
+					<DataPath>Объект.СозданныеКартриджи.Модель</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<ContextMenu name="СозданныеКартриджиМодельКонтекстноеМеню" id="28"/>
+					<ExtendedTooltip name="СозданныеКартриджиМодельExtendedTooltip" id="29"/>
 				</InputField>
 				<InputField name="СозданныеКартриджиШтрихкод" id="24">
 					<DataPath>Объект.СозданныеКартриджи.Штрихкод</DataPath>
